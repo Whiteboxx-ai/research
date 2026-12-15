@@ -8,7 +8,7 @@
 
 The first two folders contain original empirical papers. The [benchmark materials](benchmark/README.md) contain the two question banks, their publisher keys, case-level grades, request settings, and a check that reproduces the headline counts. The third folder contains the whitepaper for corporate readers.
 
-The manuscripts are author-review copies. The research manuscripts list Gautam Mehra. The selected distribution license is arXiv perpetual, non-exclusive. The papers share a benchmark in part and have different research questions. The buyer whitepaper cites the technical manuscripts by title until public identifiers are available.
+The manuscripts are author-review copies. The research manuscripts list Gautam Mehra. The supporting dataset is available under CC BY 4.0 at [10.5281/zenodo.25233080](https://doi.org/10.5281/zenodo.25233080). The papers share a benchmark in part and have different research questions. The buyer whitepaper cites the technical manuscripts by title until public identifiers are available.
 
 ## Verify and build
 
