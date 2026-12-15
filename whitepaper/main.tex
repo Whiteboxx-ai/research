@@ -45,7 +45,7 @@
 \vspace{0.15in}
 {\rmfamily\fontsize{46}{48}\selectfont\color{ink} Before an AI answer\\ becomes a business\\ decision\par}
 \vspace{8pt}
-{\fontsize{16}{22}\selectfont\color{muted} What it takes to verify the figures in an AI-generated recommendation\par}
+{\fontsize{16}{22}\selectfont\color{muted} Why web search alone falls short on exact figures, and how to verify the numbers you act on\par}
 \vspace{0.28in}
 
 \panel{accentdark}{
@@ -61,11 +61,11 @@ The agent linked to the official register. Its query used the wrong count field 
 }
 \vspace{0.24in}
 
-When a number crosses a review threshold, it can put a market on a shortlist, change a forecast, or send a team into an investigation. The person who signs off needs to know which records went into that number.
+An agent can link to the right government dataset and still give your team the wrong number. When that number determines which markets make a shortlist or which alerts get investigated, the error can change what your team does.
 
-We tested three ways of giving the same AI model access to official statistics. Of 60 questions, hosted web search got 25 right with usable citations. Direct specialist search got 39. Specialist search with Whiteboxx's maintained data got 60 on that question bank.
+In a 60-question study, web search alone left more than half the answers incorrect or without usable citations in both model runs. Specialist search helped. Giving the same specialist setup access to Whiteboxx's maintained data produced the largest further gain.
 
-\notes{The primary bank was reused after product development informed by earlier results. A separate bank with a different search configuration also favored the combined setup. Both experiments and their limits are shown on pages 3--4. \href{\studytwo}{Specialist-search study}}
+\notes{See the results and methods inside. \href{\studyone}{Web-search study} \enspace $\cdot$ \enspace \href{\studytwo}{Specialist-search study}}
 
 \newpage
 \kicker{THE RECALL COUNT}
@@ -94,7 +94,7 @@ Suppose a compliance team reviews any month with more than 275 domestic recalls.
   \node[below,font=\small,text=muted] at (9,-0.12) {Above threshold};
 \end{tikzpicture}\par
 }
-\notes{The answers come from the benchmark. The review trigger and business action are hypothetical. \href{\studytwo}{Specialist-search study} \enspace $\cdot$ \enspace \href{\benchmark}{Benchmark case fr-06}}
+\notes{The answers come from the benchmark. The review trigger and business action are hypothetical. \href{\studytwo}{Specialist-search study} \enspace $\cdot$ \enspace \href{\benchmark}{Benchmark case fr-01}}
 
 \subhead{What a reviewer needs to reopen}
 \begin{tabularx}{\linewidth}{@{}p{1.40in}X@{}}
@@ -107,36 +107,33 @@ Suppose a compliance team reviews any month with more than 275 domestic recalls.
 \bottomrule
 \end{tabularx}
 
-The original question also asked for the share of notices that were relayed. The traceable calculation is 38 divided by 295, or \textbf{12.88\%}. A reviewer can check the two counts separately before checking the division.
+A separate question asked for the share of notices that were relayed. The traceable calculation is 38 divided by 295, or \textbf{12.88\%}. A reviewer can check the two counts separately before checking the division. \href{\benchmark}{Benchmark case fr-06}.
 
 \newpage
 \kicker{BENCHMARK RESULTS}
-\headline{What changed when the agent\\ could query maintained data}
+\headline{From web search to\\ verifiable answers}
 
-We used questions from six official publishers covering exact lookups, release and definition choices, comparisons, trends, and limits in the published evidence. A passing answer had to get every material part right and provide citations a reviewer could follow to the underlying evidence. A well-supported explanation of a genuine evidence gap also counted as a pass.
+The setups answered the same 60 questions. A pass required a correct result and usable citations. Appendix A breaks out the 48 questions with answers and the 12 about limits in the evidence.
 
-\subhead{Same Astra model, same 60 questions}
-\begin{tabular}{@{}p{2.35in}lr@{}}
-\score{Hosted web search}{25}{muted}
-\score{Direct Parallel search and extraction}{39}{accent}
-\score{Parallel and Whiteboxx data}{60}{accentdark}
+\begin{tabular}{@{}p{2.60in}lr@{}}
+\score{1. Sol with web search}{29}{muted}
+\score{2. Sol with the source named}{32}{accent}
+\score{3. Astra with web search}{25}{muted}
+\score{4. Astra with direct Parallel}{39}{accent}
+\score{5. Astra with Parallel and Whiteboxx}{60}{verified}
 \end{tabular}
-\par
-\notes{Direct Parallel improved 16 answers and lost two that hosted search passed. The combined setup improved 21 answers over direct Parallel and retained all its passes. \href{\studytwo}{Specialist-search study}}
 
-\subhead{A source hint helped citations}
-\begin{tabular}{@{}p{2.35in}lr@{}}
-\score{Sol with hosted web search}{29}{muted}
-\score{Sol with web search and source name}{32}{accent}
-\score{Sol with source name and Whiteboxx}{46}{accentdark}
-\end{tabular}
-\par
-\notes{Both Sol web setups got 32 answers factually right. The source hint raised the count with usable citations from 29 to 32. The Whiteboxx setup checked maintained data first and could fall back to hosted search. \href{\studyone}{Web-search study}}
+\subhead{A source name helped citations. A model upgrade fell short.}
+Sol got 32 answers factually right with or without a source hint. Adding the name raised the total with usable citations from 29 to 32. Astra passed four fewer questions than Sol with the same hosted search settings. It gave fewer exact answers. Live search ran at different times, which may have affected what the models found.
+
+\subhead{Specialist search helped. Maintained data added more.}
+Direct Parallel added 14 passes on balance over Astra with hosted search. Adding Whiteboxx to the same Parallel setup added 21 more. Twenty were gains on factual questions. One added support to a correct explanation of an evidence limit.
 
 \panel{tint}{
-\textbf{A newer model still needs access to the right evidence.}\par
-Using the same hosted-search request settings on the primary bank, Sol passed 29 questions and Astra passed 25. The requests ran at different times, so the result can also reflect changes in live search.
+\textbf{The Sol comparison also improved with maintained data.}\par
+With the same source hint and Whiteboxx data first, Sol reached \textbf{46/60}, up from 32/60 with the hint and hosted search. Hosted search remained available for gaps.
 }
+\notes{Earlier runs on the primary question bank informed product development. \href{\studyone}{Web-search study} \enspace $\cdot$ \enspace \href{\studytwo}{Specialist-search study}}
 
 \newpage
 \kicker{WHERE THE DIFFERENCE SHOWED UP}
@@ -166,8 +163,8 @@ Direct Parallel made its largest gains in U.S. county migration and Brazil's bus
 \textbf{\$146.14} was the published 2025 average monthly residential electricity bill for North Carolina, rounded to cents. The \href{https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip}{EIA-861 archive} contains \texttt{Average\_Bill\_2025.xlsx}. Open the \texttt{Residential} worksheet at cell \texttt{E35} to see the source value of \$146.1357. \href{\benchmark}{Benchmark case eia-02}
 }
 
-\subhead{What held up on a separate question bank}
-On a different set of 60 questions with a more constrained search configuration, hosted search passed 21, direct Parallel passed 15, and the combined setup passed 53. Both the questions and the tool settings changed. The studies compare the tested setups, and the primary bank had informed earlier product development. \href{\studytwo}{Study design and limitations}
+\subhead{Why these misses matter}
+Search can point to a workbook, register or release. A decision often depends on the exact row, the right edition or the total after a specific filter. The largest gains came where the agent had to retrieve those records or calculate from them.
 
 \newpage
 \kicker{A BUYER'S EVALUATION}
@@ -186,9 +183,12 @@ Start with a recurring decision where changing one figure changes what your team
 \end{tabularx}
 
 \panel{tint}{
-\textbf{Try it with a real brief.}\par
-Bring one recurring decision, the rule your team uses, and a publisher release you already trust. \href{https://whiteboxx.ai/}{Talk to Whiteboxx} about running it alongside your current workflow.
+\textbf{Use a decision your team can replay.}\par
+Use an earlier reporting period and write down which action your rule would trigger. Run both setups against that same period. Keep the original releases and the reviewer's decision with the output.
 }
+
+\subhead{What to keep for a reviewer}
+Keep the publisher release, the record selector, the calculation inputs and the decision rule together. If a figure changes, you can see which input changed and whether it affects the action. Review AI answers and their sources before relying on them.
 
 \subhead{Research and data}
 \textbf{Is Web Search Enough for Official Statistics?}\\
@@ -196,5 +196,84 @@ A paired study of source hints, models, and curated data. \href{\studyone}{Read 
 \textbf{Where Does Specialized Search Help?}\\
 A comparison of hosted search, direct specialist search, and maintained rows. \href{\studytwo}{Read the preprint.}\par
 \notes{Whiteboxx develops the maintained data system evaluated in these studies. The studies measured answer accuracy and citation support. Financial impact was outside the study scope. \href{\benchmark}{Download the benchmark questions, publisher locators, scores, and verification code.}}
+
+\newpage
+\kicker{APPENDIX A}
+\headline{What earned a pass}
+
+Six official publishers each contributed eight questions with a verifiable answer and two about the limits of the published evidence. The 48 answerable questions covered lookups, release and definition choices, comparisons, and trends or questions requiring several inputs.
+
+\subhead{Two checks for every answer}
+A factual pass required every material part of an answer to match the publisher key. A supported pass also required a usable locator for each material claim. A workbook cell or a reproducible selection and calculation could qualify. A general publisher page could not establish a precise figure by itself.
+
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{\textbf{Answerable, of 48}} & \multicolumn{2}{c}{\textbf{Limits, of 12}} \\
+\textbf{Setup} & Correct & Supported & Correct & Supported \\
+\midrule
+Sol, web & 20 & 18 & 12 & 11 \\
+Sol, web with source named & 20 & 20 & 12 & 12 \\
+Sol, source named and Whiteboxx & 35 & 34 & 12 & 12 \\
+Astra, web & 16 & 16 & 12 & 9 \\
+Astra, direct Parallel & 28 & 28 & 12 & 11 \\
+Astra, Parallel and Whiteboxx & 48 & 48 & 12 & 12 \\
+\bottomrule
+\end{tabularx}
+
+\subhead{An evidence limit is a result}
+An average electricity bill cannot establish how many customers paid above a particular amount. An answer earns credit for explaining that limit and citing the relevant table. When a workbook publishes an exact bill and the agent cannot retrieve it, the attempt misses.
+
+\notes{The primary comparison scores one first attempt per question and setup. The judge received the publisher keys with setup names hidden. Citation formats could still reveal their origin. \href{\benchmark}{Questions, publisher keys, and case-level grades}}
+
+\newpage
+\kicker{APPENDIX B}
+\headline{What each comparison tested}
+
+\renewcommand{\arraystretch}{1.35}
+\begin{tabularx}{\linewidth}{@{}p{1.44in}X@{}}
+\toprule
+\textbf{Comparison} & \textbf{What changed} \\
+\midrule
+Source name & Sol kept the same hosted web tools. One setup received a source name. The hint contained no table, link or value. \\
+Model & The same hosted web requests were replayed on Astra. Live search took place at different times. \\
+Specialist search & Astra received direct Parallel Search and Extract in place of hosted web search, using the same questions. \\
+Maintained data & Astra kept the same direct Parallel tools and gained scoped Whiteboxx data. In the separate Sol comparison, the source hint stayed the same, with Whiteboxx checked first and hosted search available for gaps. \\
+\bottomrule
+\end{tabularx}
+
+\subhead{Where uncertainty remains}
+Earlier runs on the primary questions informed product development. On a second 60-question bank with different search limits, Astra passed 21 with hosted search, 15 with direct Parallel and 53 with Parallel and Whiteboxx. The second study changed both the questions and search limits, so the cause of Parallel's different performance is unresolved.
+
+\subhead{What the results cover}
+Direct Parallel helped with county migration and Brazil's business register on the primary bank. Hosted search already passed all ten Indian household-spending questions. The biggest further gains from maintained data came on precise records and filtered recall counts. Whiteboxx conducted the research and develops the data system tested. The study measured accuracy and citation support. The review threshold illustrates a potential decision impact.
+
+\notes{\href{\studyone}{Is Web Search Enough for Official Statistics?} \enspace $\cdot$ \enspace \href{\studytwo}{Where Does Specialized Search Help?}}
+
+\newpage
+\kicker{APPENDIX C}
+\headline{A scorecard for your own pilot}
+
+Choose a past decision where your team can reopen the original evidence. Give each setup the same question, cutoff and precision. Keep the answer key with the reviewer until the runs are complete.
+
+\renewcommand{\arraystretch}{1.38}
+\begin{tabularx}{\linewidth}{@{}p{1.32in}X@{}}
+\toprule
+\textbf{Record} & \textbf{What to capture} \\
+\midrule
+Decision rule & Write the threshold, ranking or eligibility rule and the action it triggers. \\
+Reference evidence & Save the original release, exact records, filters, units and calculation. \\
+Agent answer & Keep the first answer and citations. Record partial answers and failures. \\
+Reviewer score & Grade the result and citations independently. Flag wrong stated values, missing results, and justified limits. \\
+Decision check & Apply your rule to the reference and to each answer. Record any changed action and the time needed to verify it. \\
+\bottomrule
+\end{tabularx}
+
+\subhead{Three records worth opening}
+\textbf{French recalls, October 2026.} Reproduce the 257 domestic notices using publication dates, the domestic link filter and distinct notice numbers. \href{\benchmark}{Case fr-01}.\par
+\textbf{King County migration.} Find 90,951 individuals in the IRS county inflow file at destination 53033, summary origin 96000 and column N2. \href{\benchmark}{Case irs-01}.\par
+\textbf{North Carolina electricity bill.} Cell E35 on the Residential sheet of the 2025 EIA workbook reports \$146.1357, or \$146.14 to the cent. \href{\benchmark}{Case eia-02}.
+
+\notes{\href{\benchmark}{Download the question wording, publisher locators and scores}}
 
 \end{document}

@@ -1,0 +1,23 @@
+# Model and retrieval comparison on the original 60 questions
+
+The established Sol results are plain web at 29/60 supported, source-hinted web at 32/60, and the repaired Whiteboxx workflow at 46/60. The repaired arm includes the lake and hosted web fallback and was run after the product team saw the original failure patterns. Its original grades stay frozen. Keep all prior first attempts.
+
+| New cell | Model and tools |
+| --- | --- |
+| Hosted web | GPT-6.3 Astra on the original plain-web request, with the model field as the sole changed request field. Low reasoning, required hosted web search, 20 hosted actions, 8,000 maximum output tokens. |
+| Parallel | GPT-6.3 Astra at low reasoning. Direct Parallel v1 Fast Search and Extract, with public publisher links available for extraction. |
+| Parallel and Whiteboxx | Same direct Parallel tools and allowance. Add the verified scoped lake tools from the repaired Whiteboxx reader. Start in its approved catalog and use public evidence for gaps. |
+
+All requests start with the same question text and no source-name hint. The independent publisher answer key is supplied only to the grader. The lake catalog exposes the normal source grant and its evidence. Both Parallel cells get up to eight search requests or extracted URLs in total, eight search results per request, up to 5,000 evidence characters per result and up to ten model turns, including one reserved final turn. Use a separate eight-operation lake allowance, counting each batch selector. Use a 240-second deadline and a 45,000-token request guard in the custom loops. Each custom model call allows 3,600 output tokens. Parallel Fast and Extract are priced at $0.001 per unit for these request shapes, permitting a $0.96 worst-case scored allowance plus a small pilot under $0.99. Credentials go only in HTTP authentication. Keep first attempts and stop on uncertain usage. The answering-model ceiling is $36. Grading draws from the remaining OpenAI budget within the $40 combined ceiling, and lake queries retain their read-only byte limits.
+
+Verify the entire request replay offline and check the direct Extract API on a development publisher URL. Run the three development arms on a question outside the bank. Inspect actual calls, returned evidence, and billing. Proceed through a small matched scored checkpoint before expanding. Keep completed requests and grade all 60 matched questions. Log the actual transport, receipts and settlement. Separate an infrastructure failure from a factual miss.
+
+Blind-grade against the frozen key. Keep factual accuracy and citation trust separate and report their joint pass rate. Add decision-facing labels for wrong claims presented as established, caveated wrong claims, false claims of evidence unavailability, missing or partial answers, and justified limits. Keep the published Sol accuracy grades for the primary comparison and report any grade drift separately. Compare Astra hosted web against Sol hosted web, direct Parallel against Astra hosted web, and adding the lake against direct Parallel. Stratify publisher and task results, including losses. The tailored 46/60 repair score is a regression result, and the three new Astra configurations are assessed on the reused Sol bank.
+
+[Parallel Search](https://docs.parallel.ai/search/search-quickstart) · [Extract](https://docs.parallel.ai/extract/extract-quickstart) · [Pricing](https://docs.parallel.ai/getting-started/pricing)
+
+## Launch record
+
+The development triplet used the Nevada EIA-861 question. Direct Parallel located the relevant publisher data and calculated the three requested values. The lake arm read and cited two maintained rows and returned the same values. Hosted web explicitly left the 2025 figures unresolved. The separate direct Extract probe accepted a publisher URL that had not appeared verbatim in an earlier Search response.
+
+The collector initially required every requested extract URL to appear in metered usage. A two-URL request returned HTTP 200 on the second scored question, but the runner stopped on the usage assertion before persisting the body. The partial receipt is preserved. The attempt stays in the denominator as a launcher failure and is never resent. Its exact Parallel charge is unavailable, and the ledger reserves the maximum $0.002. The updated runner records the body first, accepts provider-reported usage up to each request's quote, and records the quote as an upper bound for a successful response without usage metadata. Quotes that would exceed the study ceiling are refused before dispatch. This repair does not change endpoint selection, model requests, the question bank or the per-attempt allowance.
