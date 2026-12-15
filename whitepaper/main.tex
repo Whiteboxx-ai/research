@@ -2,16 +2,17 @@
 \usepackage[letterpaper,top=0.74in,bottom=0.70in,left=0.80in,right=0.80in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,microtype,xcolor,tabularx,booktabs,array,fancyhdr,tikz,hyperref}
-\definecolor{ink}{HTML}{142C28}
-\definecolor{forest}{HTML}{123F35}
-\definecolor{teal}{HTML}{0D695B}
-\definecolor{muted}{HTML}{405C53}
-\definecolor{line}{HTML}{B9C9BF}
-\definecolor{mint}{HTML}{E2EFE7}
-\definecolor{ivory}{HTML}{FBF9F3}
-\definecolor{rust}{HTML}{A7432F}
-\definecolor{pale}{HTML}{F5E7DD}
-\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Before an AI Answer Becomes a Business Decision},pdfauthor={Whiteboxx},pdfsubject={A buyer guide to verifiable AI research on official statistics}}
+% whiteboxx.ai /website.css, including its success and error colors.
+\definecolor{ink}{HTML}{19191A}
+\definecolor{accent}{HTML}{8600BB}
+\definecolor{accentdark}{HTML}{64008C}
+\definecolor{muted}{HTML}{626268}
+\definecolor{line}{HTML}{DEDBD8}
+\definecolor{tint}{HTML}{F2EDF5}
+\definecolor{paper}{HTML}{FAF9F6}
+\definecolor{verified}{HTML}{245E36}
+\definecolor{reported}{HTML}{9A152F}
+\hypersetup{colorlinks=true,urlcolor=accentdark,pdftitle={Before an AI Answer Becomes a Business Decision},pdfauthor={Whiteboxx},pdfsubject={A buyer guide to verifiable AI research on official statistics}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{8pt}
 \setlength{\headheight}{16pt}
@@ -19,34 +20,35 @@
 \renewcommand{\familydefault}{\sfdefault}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\bfseries\color{forest} WHITEBOXX}
+\fancyhead[L]{\small\bfseries\color{ink} WHITEBOXX}
 \fancyhead[R]{\small\color{muted} RESEARCH FOR ENTERPRISE BUYERS}
 \fancyfoot[L]{\footnotesize\color{muted} BEFORE AN AI ANSWER BECOMES A BUSINESS DECISION}
-\fancyfoot[R]{\footnotesize\color{forest}\bfseries \thepage}
+\fancyfoot[R]{\footnotesize\color{ink}\bfseries \thepage}
 \renewcommand{\headrulewidth}{0.35pt}
 \renewcommand{\footrulewidth}{0.35pt}
 \newcommand{\studyone}{https://doi.org/10.5281/zenodo.25233612}
 \newcommand{\studytwo}{https://doi.org/10.5281/zenodo.25233663}
 \newcommand{\benchmark}{https://doi.org/10.5281/zenodo.25233080}
-\newcommand{\kicker}[1]{{\small\bfseries\color{teal} #1\par}}
-\newcommand{\headline}[1]{{\rmfamily\fontsize{34}{37}\selectfont\color{forest} #1\par}\vspace{2pt}}
-\newcommand{\subhead}[1]{\vspace{5pt}{\large\bfseries\color{forest}#1\par}}
+\newcommand{\kicker}[1]{{\small\bfseries\color{accent} #1\par}}
+\newcommand{\headline}[1]{{\rmfamily\fontsize{34}{37}\selectfont\color{ink} #1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\vspace{5pt}{\large\bfseries\color{ink}#1\par}}
 \newcommand{\notes}[1]{{\small\color{muted}#1\par}}
 \newcommand{\panel}[2]{\par\noindent\begingroup\setlength{\fboxsep}{14pt}\colorbox{#1}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{5pt}#2\end{minipage}}\endgroup\par}
-\newcommand{\score}[3]{#1 & \begin{tikzpicture}[x=0.057in,y=1pt,baseline=-2pt]\fill[line!32] (0,0) rectangle (60,9);\fill[#3] (0,0) rectangle (#2,9);\end{tikzpicture} & \textbf{#2/60} \\[9pt]}
-\newcommand{\sourcecell}[3]{#1 & #2 & #3 & \cellcolor{mint}\textbf{10} \\}
+\newcommand{\score}[3]{#1 & \begin{tikzpicture}[x=0.057in,y=1pt,baseline=-2pt]\fill[line!55!paper] (0,0) rectangle (60,9);\fill[#3] (0,0) rectangle (#2,9);\end{tikzpicture} & \textbf{#2/60} \\[9pt]}
+\newcommand{\sourcecell}[3]{#1 & #2 & #3 & \cellcolor{tint}\textbf{10} \\}
 \usepackage{colortbl}
 
 \begin{document}
+\pagecolor{paper}
 \color{ink}
 \kicker{DECEMBER 2026}
 \vspace{0.15in}
-{\rmfamily\fontsize{46}{48}\selectfont\color{forest} Before an AI answer\\ becomes a business\\ decision\par}
+{\rmfamily\fontsize{46}{48}\selectfont\color{ink} Before an AI answer\\ becomes a business\\ decision\par}
 \vspace{8pt}
 {\fontsize{16}{22}\selectfont\color{muted} What it takes to verify the figures in an AI-generated recommendation\par}
 \vspace{0.28in}
 
-\panel{forest}{
+\panel{accentdark}{
 \color{white}
 {\small\bfseries FRANCE \enspace $\cdot$ \enspace OCTOBER 2026 PRODUCT RECALLS\par}
 \vspace{6pt}
@@ -71,23 +73,23 @@ We tested three ways of giving the same AI model access to official statistics. 
 
 Suppose a compliance team reviews any month with more than 275 domestic recalls. The agent's answer of 292 would put October on the review list. The benchmark's verified count of 257 would keep it off.
 
-\panel{ivory}{
+\panel{paper}{
 \textbf{The verified count falls below the review threshold}\par
 \notes{Domestic product recall notices, France, October 2026}
 \vspace{5pt}
 \centering
 \begin{tikzpicture}[x=0.99cm,y=1cm]
-  \fill[mint] (0,0.35) rectangle (12,0.68);
-  \fill[pale] (6,0.35) rectangle (12,0.68);
+  \fill[verified!12!paper] (0,0.35) rectangle (12,0.68);
+  \fill[reported!12!paper] (6,0.35) rectangle (12,0.68);
   \draw[muted] (0,0.35) -- (12,0.35);
   \foreach \x/\n in {0/245,2/255,4/265,8/285,10/295,12/305}
     {\draw[muted] (\x,0.35) -- (\x,0.25);\node[below,font=\scriptsize,text=muted] at (\x,0.23) {\n};}
-  \draw[forest,dashed,thick] (6,0.16) -- (6,1.10);
-  \node[above,font=\small\bfseries,text=forest] at (6,1.07) {275 review threshold};
-  \fill[teal] (2.4,0.515) circle (3pt);
-  \fill[rust] (9.4,0.515) circle (3pt);
-  \node[above,font=\small\bfseries,text=teal] at (2.4,0.71) {257 verified};
-  \node[above,font=\small\bfseries,text=rust] at (9.4,0.71) {292 reported};
+  \draw[accentdark,dashed,thick] (6,0.16) -- (6,1.10);
+  \node[above,font=\small\bfseries,text=accentdark] at (6,1.07) {275 review threshold};
+  \fill[verified] (2.4,0.515) circle (3pt);
+  \fill[reported] (9.4,0.64) -- (9.5,0.515) -- (9.4,0.39) -- (9.3,0.515) -- cycle;
+  \node[above,font=\small\bfseries,text=verified] at (2.4,0.71) {257 verified};
+  \node[above,font=\small\bfseries,text=reported] at (9.4,0.71) {292 reported};
   \node[below,font=\small,text=muted] at (2.9,-0.12) {Below threshold};
   \node[below,font=\small,text=muted] at (9,-0.12) {Above threshold};
 \end{tikzpicture}\par
@@ -116,8 +118,8 @@ We used questions from six official publishers covering exact lookups, release a
 \subhead{Same Astra model, same 60 questions}
 \begin{tabular}{@{}p{2.35in}lr@{}}
 \score{Hosted web search}{25}{muted}
-\score{Direct Parallel search and extraction}{39}{teal}
-\score{Parallel and Whiteboxx data}{60}{forest}
+\score{Direct Parallel search and extraction}{39}{accent}
+\score{Parallel and Whiteboxx data}{60}{accentdark}
 \end{tabular}
 \par
 \notes{Direct Parallel improved 16 answers and lost two that hosted search passed. The combined setup improved 21 answers over direct Parallel and retained all its passes. \href{\studytwo}{Specialist-search study}}
@@ -125,13 +127,13 @@ We used questions from six official publishers covering exact lookups, release a
 \subhead{A source hint helped citations}
 \begin{tabular}{@{}p{2.35in}lr@{}}
 \score{Sol with hosted web search}{29}{muted}
-\score{Sol with web search and source name}{32}{teal}
-\score{Sol with source name and Whiteboxx}{46}{forest}
+\score{Sol with web search and source name}{32}{accent}
+\score{Sol with source name and Whiteboxx}{46}{accentdark}
 \end{tabular}
 \par
 \notes{Both Sol web setups got 32 answers factually right. The source hint raised the count with usable citations from 29 to 32. The Whiteboxx setup checked maintained data first and could fall back to hosted search. \href{\studyone}{Web-search study}}
 
-\panel{mint}{
+\panel{tint}{
 \textbf{A newer model still needs access to the right evidence.}\par
 Using the same hosted-search request settings on the primary bank, Sol passed 29 questions and Astra passed 25. The requests ran at different times, so the result can also reflect changes in live search.
 }
@@ -159,7 +161,7 @@ Using the same hosted-search request settings on the primary bank, Sol passed 29
 
 Direct Parallel made its largest gains in U.S. county migration and Brazil's business register. Hosted search already passed every Indian household-spending question. The largest remaining gains from Whiteboxx came on French recalls and U.S. electricity bills, where the agent needed an exact count or a particular cell.
 
-\panel{ivory}{
+\panel{paper}{
 \textbf{What an exact citation looks like}\par
 \textbf{\$146.14} was the published 2025 average monthly residential electricity bill for North Carolina, rounded to cents. The \href{https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip}{EIA-861 archive} contains \texttt{Average\_Bill\_2025.xlsx}. Open the \texttt{Residential} worksheet at cell \texttt{E35} to see the source value of \$146.1357. \href{\benchmark}{Benchmark case eia-02}
 }
@@ -183,7 +185,7 @@ Start with a recurring decision where changing one figure changes what your team
 \bottomrule
 \end{tabularx}
 
-\panel{mint}{
+\panel{tint}{
 \textbf{Try it with a real brief.}\par
 Bring one recurring decision, the rule your team uses, and a publisher release you already trust. \href{https://whiteboxx.ai/}{Talk to Whiteboxx} about running it alongside your current workflow.
 }
