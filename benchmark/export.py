@@ -63,7 +63,7 @@ def main():
         ))
     assert len(output) == 360 and len({row[:2] for row in output}) == 360
     with (destination / "scores.csv").open("w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(fields)
         writer.writerows(sorted(output))
 
@@ -99,7 +99,7 @@ def main():
     rows = read(other_run / "grading/joined.json")
     assert len(rows) == 180
     with (destination / "second-bank-scores.csv").open("w", newline="") as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(("case", "arm", "factual", "citation", "supported"))
         writer.writerows(sorted(
             (row["case"], row["arm"], int(row["correct"]), row["citation"], int(row["supported"]))
