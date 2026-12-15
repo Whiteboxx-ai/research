@@ -65,7 +65,7 @@ An agent can link to the right government dataset and still give your team the w
 
 In a 60-question study, web search alone left more than half the answers incorrect or without usable citations in both model runs. Specialist search helped. Giving the same specialist setup access to Whiteboxx's maintained data produced the largest further gain.
 
-\notes{See the results and methods inside. \href{\studyone}{Web-search study} \enspace $\cdot$ \enspace \href{\studytwo}{Specialist-search study}}
+\notes{Inside: what web search missed, how Parallel recovered some of the figures, and how the maintained-data setup answered a question all the way to the original workbook cell. \href{\studyone}{Web-search study} \enspace $\cdot$ \enspace \href{\studytwo}{Specialist-search study}}
 
 \newpage
 \kicker{THE RECALL COUNT}
@@ -136,6 +136,97 @@ With the same source hint and Whiteboxx data first, Sol reached \textbf{46/60}, 
 \notes{Earlier runs on the primary question bank informed product development. \href{\studyone}{Web-search study} \enspace $\cdot$ \enspace \href{\studytwo}{Specialist-search study}}
 
 \newpage
+\kicker{WHERE WEB SEARCH FALLS SHORT}
+\headline{Finding the source is\\ only the first step}
+
+An agent needs the right release, the right row and a citation a reviewer can follow. The hosted web tool could search, open pages and find text within them. It could often point the model to the right publication. The question still depended on whether the model could read the CSV row, workbook cell or complete set of records it needed.
+
+\renewcommand{\arraystretch}{1.30}
+\begin{tabularx}{\linewidth}{@{}p{1.36in}X@{}}
+\toprule
+\textbf{Where it breaks} & \textbf{What happened in the study} \\
+\midrule
+The file is located but the rows are missing & On a Colorado migration question, Astra found the official IRS release, the CSV filename, the exact county keys and the right column. It could not retrieve the two records and left the comparison blank. \\
+A page about one release is read as evidence about another & On a 2025 electricity-bill question, Astra found EIA's notice that an older publication had ended. The agency still published the requested number in a separate annual workbook. \\
+The query returns a different count & On French recalls, the specialist-search setup executed a query against the official publisher. The query used a different identifier and left out the domestic-only rule, so the answer used the wrong count. \\
+\bottomrule
+\end{tabularx}
+
+\subhead{Most misses came from leaving the answer out}
+On the 48 questions with published answers, Astra with hosted search got 16 factually right. Of the other 32, 23 were missing or partial answers and nine wrongly concluded that published evidence could not establish the result. The audit found no wrong numerical answers in that setup. In the same hosted-search configuration, Sol got 20 of the 48 right. The five questions Sol answered correctly and Astra missed all ended without an exact figure from Astra.
+
+A blank answer leaves a visible task for the reviewer. A false claim that the evidence is unavailable can quietly end the search. A wrong figure with an official citation can go straight into a spreadsheet or a decision. A review process needs to detect all three.
+
+\notes{\href{\studyone}{Web-search audit} \enspace $\cdot$ \enspace \href{\benchmark}{IRS case irs-05 and EIA case eia-02}}
+
+\newpage
+\kicker{WHAT PARALLEL CHANGES}
+\headline{Search finds the file.\\ Extraction can read it.}
+
+In the specialist setup, the same Astra model called Parallel directly in place of OpenAI's hosted web tool. The model first sent search terms and a description of what to find. Parallel Search returned links and excerpts. If the excerpts lacked the figure, the model could give a public link to Parallel Extract and ask for the relevant lines. Each tool returned text for Astra to use in its next step or its final answer.
+
+\subhead{A case where the second step worked}
+The question asked how many incoming individuals the IRS counted for two Colorado counties in 2023--24, including domestic and foreign origins. It also asked for the signed difference. The hosted-web answer found the exact file and field but gave neither count. In the Parallel run, the search response located the county inflow CSV. A subsequent Extract request targeted the two all-origins rows and returned both values in the excerpts.
+
+\panel{tint}{
+\textbf{What the model could verify from the IRS excerpts}\par
+Jefferson County: \textbf{39,367 individuals}. Arapahoe County: \textbf{46,863 individuals}. Jefferson minus Arapahoe: \textbf{-7,496}. Both counts come from column N2 of the same release and use the same origin total. \href{\benchmark}{Case irs-05}.
+}
+
+\subhead{Public extraction still leaves the data choices to the model}
+The model chooses the release, field, filters and arithmetic. An official URL can faithfully return the result of an incorrectly specified query. In France's recall register, direct Parallel gave the model access to a publisher query and the model treated its output as the domestic total. Access improved. The selection was still wrong.
+
+Direct Parallel moved Astra from 25 to 39 supported answers. Its biggest gains were U.S. county migration and Brazil's business register. It still missed 20 of the 48 questions with a published answer. On a different bank with more restrictive tool limits, Parallel scored below hosted search. Both the questions and tool limits changed in that comparison.
+
+\notes{\href{\studytwo}{Specialist-search study and collection settings}}
+
+\newpage
+\kicker{WHAT WHITEBOXX ADDS}
+\headline{Ask for the row\\ the decision depends on}
+
+The combined setup kept Parallel Search and Extract. It also gave Astra access to official figures that Whiteboxx had already loaded into tables. The model checked the catalog first and could search the web when it needed evidence the tables did not provide.
+
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\linewidth}{@{}p{1.36in}X@{}}
+\toprule
+\textbf{Step} & \textbf{What the agent gets} \\
+\midrule
+Inspect the catalog & A list of approved datasets and their available measures. For EIA, an average monthly bill is a different measure from cents per kWh or monthly usage. \\
+Specify the request & The agent selects the measure, release or period, geography and applicable breakdowns. For the electricity example, it asked for North Carolina, 2025 and the residential sector. \\
+Read records & The reader returns structured values, units and period, with retained record IDs and original publisher references where available. A count can also carry the rule used to produce it. \\
+Verify or look further & The model cites the records it uses and performs any required calculation. It can use Parallel to find a missing figure, definition or methodology. \\
+\bottomrule
+\end{tabularx}
+
+\subhead{How the French count was prepared}
+Before the question was asked, Whiteboxx had grouped the French register by publication month, identified domestic notices by their link ending, and counted each notice number once. The model selected the domestic count for October. The tool returned 257 with the counting rules and a link to the register, so a reviewer could check which notices were included.
+
+In the benchmark, Whiteboxx had access to the relevant publisher for each question. The result reflects that access, the prepared tables, the tools and the instruction to consult them first.
+
+\notes{\href{\studytwo}{Read methods and limits} \enspace $\cdot$ \enspace \href{\benchmark}{RappelConso case fr-01}}
+
+\newpage
+\kicker{ONE QUESTION, THREE PATHS}
+\headline{Where EIA published\\ the 2025 bill}
+
+We asked for the published 2025 average monthly residential electricity bill in North Carolina. The correct answer was \textbf{\$146.14}. All three setups used Astra. The saved calls show what each setup had before it answered.
+
+\subhead{Hosted web found the wrong publication for the task}
+The model found the 2024 bill and the notice that EIA's older series had ended. It also found a 2025 price per kilowatt-hour. It correctly kept those two figures out of the answer. It stopped short of the separate annual workbook and concluded that it could not verify a published 2025 bill.
+
+\subhead{Parallel found references but stopped after search}
+The model asked Parallel Search whether the 2025 average-bill table was available. In this attempt it stopped after search, without extracting the workbook or its cell. It again treated evidence about the older publication as a reason to leave the 2025 number unresolved. The model could have requested an extract from a relevant link. It ended the attempt after search.
+
+\subhead{Whiteboxx returned the 2025 residential record}
+The model found the 2025 average-bill table and asked for the North Carolina residential row. It received \textbf{\$146.1357}, rounded it to cents and cited the annual archive and table. It made no Parallel call on this question. A reviewer can reopen \texttt{Average\_Bill\_2025.xlsx}, Residential cell E35, in the publisher archive.
+
+\panel{paper}{
+\textbf{Public search still served a role.}\par
+For rural Odisha, the catalog lookup returned no spending figure. The model used Parallel to find India's official survey estimate, including the assigned value of specified free welfare items. The cited figure was 3,509 rupees per person per month.
+}
+\notes{\href{\benchmark}{Cases eia-02 and hces-03} \enspace $\cdot$ \enspace \href{https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip}{Original EIA release}}
+
+\newpage
 \kicker{WHERE THE DIFFERENCE SHOWED UP}
 \headline{The hardest answers lived\\ inside registers and workbooks}
 
@@ -163,8 +254,8 @@ Direct Parallel made its largest gains in U.S. county migration and Brazil's bus
 \textbf{\$146.14} was the published 2025 average monthly residential electricity bill for North Carolina, rounded to cents. The \href{https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip}{EIA-861 archive} contains \texttt{Average\_Bill\_2025.xlsx}. Open the \texttt{Residential} worksheet at cell \texttt{E35} to see the source value of \$146.1357. \href{\benchmark}{Benchmark case eia-02}
 }
 
-\subhead{Why these misses matter}
-Search can point to a workbook, register or release. A decision often depends on the exact row, the right edition or the total after a specific filter. The largest gains came where the agent had to retrieve those records or calculate from them.
+\subhead{Where the gains were concentrated}
+Direct Parallel made its biggest gains on U.S. county migration and the Brazilian business register. French recalls and electricity bills accounted for 13 of the 21 further gains from Whiteboxx. Both web setups already passed all ten Indian household-spending questions.
 
 \newpage
 \kicker{A BUYER'S EVALUATION}
@@ -244,6 +335,9 @@ Maintained data & Astra kept the same direct Parallel tools and gained scoped Wh
 
 \subhead{Where uncertainty remains}
 Earlier runs on the primary questions informed product development. On a second 60-question bank with different search limits, Astra passed 21 with hosted search, 15 with direct Parallel and 53 with Parallel and Whiteboxx. The second study changed both the questions and search limits, so the cause of Parallel's different performance is unresolved.
+
+\subhead{How often the combined setup used each tool}
+The combined setup received maintained rows on 59 of 60 questions and called Parallel on 15. All 21 answers that newly passed against direct Parallel cited a maintained record. Two also called Parallel. These counts describe the paths taken in this experiment. In a workflow with different sources, use can change with coverage.
 
 \subhead{What the results cover}
 Direct Parallel helped with county migration and Brazil's business register on the primary bank. Hosted search already passed all ten Indian household-spending questions. The biggest further gains from maintained data came on precise records and filtered recall counts. Whiteboxx conducted the research and develops the data system tested. The study measured accuracy and citation support. The review threshold illustrates a potential decision impact.
