@@ -1,74 +1,198 @@
 \documentclass[11pt]{article}
-\usepackage[margin=0.85in]{geometry}
-\usepackage{xcolor,booktabs,microtype,hyperref}
-\definecolor{ink}{HTML}{102A2A}
-\definecolor{green}{HTML}{12665C}
-\definecolor{graygreen}{HTML}{E9F3EF}
-\hypersetup{colorlinks,linkcolor=green,urlcolor=green}
+\usepackage[letterpaper,top=0.74in,bottom=0.70in,left=0.80in,right=0.80in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,xcolor,tabularx,booktabs,array,fancyhdr,tikz,hyperref}
+\definecolor{ink}{HTML}{142C28}
+\definecolor{forest}{HTML}{123F35}
+\definecolor{teal}{HTML}{0D695B}
+\definecolor{muted}{HTML}{405C53}
+\definecolor{line}{HTML}{B9C9BF}
+\definecolor{mint}{HTML}{E2EFE7}
+\definecolor{ivory}{HTML}{FBF9F3}
+\definecolor{rust}{HTML}{A7432F}
+\definecolor{pale}{HTML}{F5E7DD}
+\hypersetup{colorlinks=true,urlcolor=teal,pdftitle={Before an AI Answer Becomes a Business Decision},pdfauthor={Whiteboxx},pdfsubject={A buyer guide to verifiable AI research on official statistics}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.5em}
-\pagestyle{plain}
-\newcommand{\casebox}[1]{\noindent\colorbox{graygreen}{\parbox{\dimexpr\linewidth-2\fboxsep}{\vspace{0.25em}#1\vspace{0.25em}}}}
-\newcommand{\barrow}[3]{#1 & {\color{#3}\rule{#2mm}{7pt}} & #2/60 \\[4pt]}
+\setlength{\parskip}{8pt}
+\setlength{\headheight}{16pt}
+\setlength{\footskip}{26pt}
+\renewcommand{\familydefault}{\sfdefault}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\bfseries\color{forest} WHITEBOXX}
+\fancyhead[R]{\small\color{muted} RESEARCH FOR ENTERPRISE BUYERS}
+\fancyfoot[L]{\footnotesize\color{muted} BEFORE AN AI ANSWER BECOMES A BUSINESS DECISION}
+\fancyfoot[R]{\footnotesize\color{forest}\bfseries \thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\footrulewidth}{0.35pt}
+\newcommand{\studyone}{https://doi.org/10.5281/zenodo.25233612}
+\newcommand{\studytwo}{https://doi.org/10.5281/zenodo.25233663}
+\newcommand{\benchmark}{https://doi.org/10.5281/zenodo.25233080}
+\newcommand{\kicker}[1]{{\small\bfseries\color{teal} #1\par}}
+\newcommand{\headline}[1]{{\rmfamily\fontsize{34}{37}\selectfont\color{forest} #1\par}\vspace{2pt}}
+\newcommand{\subhead}[1]{\vspace{5pt}{\large\bfseries\color{forest}#1\par}}
+\newcommand{\notes}[1]{{\small\color{muted}#1\par}}
+\newcommand{\panel}[2]{\par\noindent\begingroup\setlength{\fboxsep}{14pt}\colorbox{#1}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}\setlength{\parskip}{5pt}#2\end{minipage}}\endgroup\par}
+\newcommand{\score}[3]{#1 & \begin{tikzpicture}[x=0.057in,y=1pt,baseline=-2pt]\fill[line!32] (0,0) rectangle (60,9);\fill[#3] (0,0) rectangle (#2,9);\end{tikzpicture} & \textbf{#2/60} \\[9pt]}
+\newcommand{\sourcecell}[3]{#1 & #2 & #3 & \cellcolor{mint}\textbf{10} \\}
+\usepackage{colortbl}
+
 \begin{document}
 \color{ink}
-{\small\bfseries\color{green} WHITEBOXX \hfill DECEMBER 2026}
+\kicker{DECEMBER 2026}
+\vspace{0.15in}
+{\rmfamily\fontsize{46}{48}\selectfont\color{forest} Before an AI answer\\ becomes a business\\ decision\par}
+\vspace{8pt}
+{\fontsize{16}{22}\selectfont\color{muted} What it takes to verify the figures in an AI-generated recommendation\par}
+\vspace{0.28in}
 
-\vspace{0.9em}
-{\Huge\bfseries Before an AI answer\\[2pt] becomes a business decision\par}
-\vspace{0.5em}
-{\large How to verify the numbers an AI agent uses to recommend a decision\par}
+\panel{forest}{
+\color{white}
+{\small\bfseries FRANCE \enspace $\cdot$ \enspace OCTOBER 2026 PRODUCT RECALLS\par}
+\vspace{6pt}
+\begin{tabularx}{\linewidth}{@{}X X@{}}
+{\rmfamily\fontsize{55}{59}\selectfont 292} & {\rmfamily\fontsize{55}{59}\selectfont 257} \\
+\textbf{The number the agent gave} & \textbf{The count the register supports}
+\end{tabularx}\par
+\vspace{5pt}
+The agent linked to the official register. Its query used the wrong count field and omitted the filter for domestic notices.
+}
+\vspace{0.24in}
 
-\section*{A correct link can still lead to a wrong decision}
-An AI agent reported \textbf{292 domestic product recalls in France in October 2026}. It linked to an official government API. The source was real, but the request omitted the filter that distinguishes domestic recalls from European alerts relayed by France. The published register contained \textbf{257 distinct domestic notices} under the benchmark's definition.
+When a number crosses a review threshold, it can put a market on a shortlist, change a forecast, or send a team into an investigation. The person who signs off needs to know which records went into that number.
 
-\casebox{Suppose a compliance team reviews any month above \textbf{275 domestic recalls}. At 292, the month triggers review. At 257, it does not. The figures came from the benchmark. The trigger and resulting business action are hypothetical.}
+We tested three ways of giving the same AI model access to official statistics. Of 60 questions, hosted web search got 25 right with usable citations. Direct specialist search got 39. Specialist search with Whiteboxx's maintained data got 60 on that question bank.
 
-The mistake was in the observation the agent selected. A reviewer would need to check the definition, the date field, which records counted, and the identifier used to deduplicate them. A government link by itself answers none of those questions.
+\notes{The primary bank was reused after product development informed by earlier results. A separate bank with a different search configuration also favored the combined setup. Both experiments and their limits are shown on pages 3--4. \href{\studytwo}{Specialist-search study}}
 
-\section*{What changed when we gave the agent better access}
-We asked the same 60 official-data questions across six publishers. Answers had to be complete and correct, with citations that a reviewer could use to recover the evidence. Correctly explaining a genuine limit also earned credit.
+\newpage
+\kicker{THE RECALL COUNT}
+\headline{One count would trigger\\ a review. The other falls short.}
 
-\begin{center}
-\begin{tabular}{@{}llr@{}}
-\textbf{Same model and same questions} & & \textbf{Passed} \\[4pt]
-\barrow{Astra with hosted web search}{25}{ink}
-\barrow{Astra with direct Parallel search}{39}{ink}
-\barrow{Astra with Parallel and Whiteboxx data}{60}{green}
+Suppose a compliance team reviews any month with more than 275 domestic recalls. The agent's answer of 292 would put October on the review list. The benchmark's verified count of 257 would keep it off.
+
+\panel{ivory}{
+\textbf{The verified count falls below the review threshold}\par
+\notes{Domestic product recall notices, France, October 2026}
+\vspace{5pt}
+\centering
+\begin{tikzpicture}[x=0.99cm,y=1cm]
+  \fill[mint] (0,0.35) rectangle (12,0.68);
+  \fill[pale] (6,0.35) rectangle (12,0.68);
+  \draw[muted] (0,0.35) -- (12,0.35);
+  \foreach \x/\n in {0/245,2/255,4/265,8/285,10/295,12/305}
+    {\draw[muted] (\x,0.35) -- (\x,0.25);\node[below,font=\scriptsize,text=muted] at (\x,0.23) {\n};}
+  \draw[forest,dashed,thick] (6,0.16) -- (6,1.10);
+  \node[above,font=\small\bfseries,text=forest] at (6,1.07) {275 review threshold};
+  \fill[teal] (2.4,0.515) circle (3pt);
+  \fill[rust] (9.4,0.515) circle (3pt);
+  \node[above,font=\small\bfseries,text=teal] at (2.4,0.71) {257 verified};
+  \node[above,font=\small\bfseries,text=rust] at (9.4,0.71) {292 reported};
+  \node[below,font=\small,text=muted] at (2.9,-0.12) {Below threshold};
+  \node[below,font=\small,text=muted] at (9,-0.12) {Above threshold};
+\end{tikzpicture}\par
+}
+\notes{The answers come from the benchmark. The review trigger and business action are hypothetical. \href{\studytwo}{Specialist-search study} \enspace $\cdot$ \enspace \href{\benchmark}{Benchmark case fr-06}}
+
+\subhead{What a reviewer needs to reopen}
+\begin{tabularx}{\linewidth}{@{}p{1.40in}X@{}}
+\toprule
+\textbf{Publisher} & \href{https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits}{France's RappelConso V2 register} \\
+\textbf{Publication dates} & October 1 through October 31, 2026 \\
+\textbf{Records counted} & Distinct notice identifiers (\texttt{numero\_fiche}) \\
+\textbf{Domestic filter} & Notice link ending in \texttt{interne}, across all product categories \\
+\textbf{Verified result} & 257 domestic notices. A separate filter yields 38 European alerts relayed by France. \\
+\bottomrule
+\end{tabularx}
+
+The original question also asked for the share of notices that were relayed. The traceable calculation is 38 divided by 295, or \textbf{12.88\%}. A reviewer can check the two counts separately before checking the division.
+
+\newpage
+\kicker{BENCHMARK RESULTS}
+\headline{What changed when the agent\\ could query maintained data}
+
+We used questions from six official publishers covering exact lookups, release and definition choices, comparisons, trends, and limits in the published evidence. A passing answer had to get every material part right and provide citations a reviewer could follow to the underlying evidence. A well-supported explanation of a genuine evidence gap also counted as a pass.
+
+\subhead{Same Astra model, same 60 questions}
+\begin{tabular}{@{}p{2.35in}lr@{}}
+\score{Hosted web search}{25}{muted}
+\score{Direct Parallel search and extraction}{39}{teal}
+\score{Parallel and Whiteboxx data}{60}{forest}
 \end{tabular}
-\end{center}
+\par
+\notes{Direct Parallel improved 16 answers and lost two that hosted search passed. The combined setup improved 21 answers over direct Parallel and retained all its passes. \href{\studytwo}{Specialist-search study}}
 
-In the separate Sol comparison on the same bank, naming the source moved the score from 29 to 32 with usable citations. The evaluated Whiteboxx configuration reached 46. Changing the web-only model from Sol to Astra yielded 25 on that run, with the same requests issued at a later date.
+\subhead{A source hint helped citations}
+\begin{tabular}{@{}p{2.35in}lr@{}}
+\score{Sol with hosted web search}{29}{muted}
+\score{Sol with web search and source name}{32}{teal}
+\score{Sol with source name and Whiteboxx}{46}{forest}
+\end{tabular}
+\par
+\notes{Both Sol web setups got 32 answers factually right. The source hint raised the count with usable citations from 29 to 32. The Whiteboxx setup checked maintained data first and could fall back to hosted search. \href{\studyone}{Web-search study}}
 
-\clearpage
-\small
-{\small\bfseries\color{green} WHITEBOXX}
+\panel{mint}{
+\textbf{A newer model still needs access to the right evidence.}\par
+Using the same hosted-search request settings on the primary bank, Sol passed 29 questions and Astra passed 25. The requests ran at different times, so the result can also reflect changes in live search.
+}
 
-\section*{What each tool can do for a team}
-\textbf{Use web search to find the publication and context.}
-A public page may already answer a straightforward question. Both Astra search setups passed all ten questions in the India household-spending family. Search is also useful for understanding what a source measures and looking beyond the maintained catalog.
+\newpage
+\kicker{WHERE THE DIFFERENCE SHOWED UP}
+\headline{The hardest answers lived\\ inside registers and workbooks}
 
-\textbf{Use specialist search to reach more of the source material.}
-Direct Parallel added supported answers on IRS migration and the Brazilian business register. It still missed some workbook values and recall counts. Finding an archive or a relevant register page can leave the requested row unresolved.
+\subhead{Correct answers with usable citations, out of 10 per source}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabularx}{\linewidth}{@{}X >{\centering\arraybackslash}p{0.80in} >{\centering\arraybackslash}p{0.85in} >{\centering\arraybackslash}p{1.10in}@{}}
+\toprule
+\textbf{Publisher or dataset} & \textbf{Hosted web} & \textbf{Direct Parallel} & \textbf{Parallel + Whiteboxx} \\
+\midrule
+\sourcecell{U.S. Census American Community Survey}{4}{6}
+\sourcecell{U.S. IRS county migration}{2}{7}
+\sourcecell{U.S. Energy Information Administration}{2}{5}
+\sourcecell{Brazil's IBGE business register}{5}{9}
+\sourcecell{France's RappelConso recall register}{2}{2}
+\sourcecell{India's MoSPI household spending survey}{10}{10}
+\bottomrule
+\end{tabularx}
+\par\vspace{2pt}
+\notes{Primary 60-question bank, GPT-6.3 Astra. \href{\studytwo}{Specialist-search study} \enspace $\cdot$ \enspace \href{\benchmark}{Case-level scores}}
 
-\textbf{Use Whiteboxx when a decision depends on an exact observation.}
-Whiteboxx agents can query maintained data by measure, edition, place, and breakdown, and carry the publisher reference or record identifier into the answer. That makes the figures behind a comparison visible to the person who signs it off. In the benchmark, the combined setup recovered figures that the search-only setups left unresolved, including EIA workbook values and distinct French recall counts. It also correctly explained all 12 genuine evidence limits.
+Direct Parallel made its largest gains in U.S. county migration and Brazil's business register. Hosted search already passed every Indian household-spending question. The largest remaining gains from Whiteboxx came on French recalls and U.S. electricity bills, where the agent needed an exact count or a particular cell.
 
-\section*{How to trial it on a decision you already make}
-Choose one recurring decision where an error changes a threshold, rank, eligibility outcome, or budget. Give your existing research workflow and Whiteboxx the same briefs. Before seeing the responses, have the person responsible for the decision record the official evidence, required precision, and acceptable reasons to leave a result unresolved.
+\panel{ivory}{
+\textbf{What an exact citation looks like}\par
+\textbf{\$146.14} was the published 2025 average monthly residential electricity bill for North Carolina, rounded to cents. The \href{https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip}{EIA-861 archive} contains \texttt{Average\_Bill\_2025.xlsx}. Open the \texttt{Residential} worksheet at cell \texttt{E35} to see the source value of \$146.1357. \href{\benchmark}{Benchmark case eia-02}
+}
 
-\begin{enumerate}
-\item Compare whether the same decision would follow from each answer. Check the geography, period, unit, and calculation.
-\item Ask a second reviewer to reopen every material citation and find the observation it is cited for.
-\item Record wrong claims separately from missing answers. Measure the review time and any rework needed before sign-off.
-\end{enumerate}
+\subhead{What held up on a separate question bank}
+On a different set of 60 questions with a more constrained search configuration, hosted search passed 21, direct Parallel passed 15, and the combined setup passed 53. Both the questions and the tool settings changed. The studies compare the tested setups, and the primary bank had informed earlier product development. \href{\studytwo}{Study design and limitations}
 
-\casebox{Bring a recurring brief, its decision rule, and one release your team already trusts to an evaluation with \href{https://whiteboxx.ai/}{Whiteboxx}. Compare the evidence you can reopen alongside the answers you receive.}
+\newpage
+\kicker{A BUYER'S EVALUATION}
+\headline{Test the evidence on a decision\\ you already make}
 
-\section*{Research behind these findings}
-\href{https://doi.org/10.5281/zenodo.25233612}{\textit{Is Web Search Enough for Official Statistics?}} A Paired Study of Source Hints, Models, and Curated Data.
+Start with a recurring decision where changing one figure changes what your team does. A market-entry shortlist, a price index update, or a monthly review threshold gives you a concrete way to judge whether a research answer is ready to use.
 
-\href{https://doi.org/10.5281/zenodo.25233663}{\textit{Where Does Specialized Search Help?}} Web Retrieval and Curated Rows for Official Statistics.
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\linewidth}{@{}p{1.55in}X@{}}
+\toprule
+\textbf{Before answering} & Write down the decision rule, eligible records, data cutoff, and required precision. Keep the reference answers with the reviewer. \\[3pt]
+\textbf{During the test} & Send your existing agent and the Whiteboxx setup the same questions. Include a straightforward lookup, a historical release, a calculation, and a genuine gap. \\[3pt]
+\textbf{At sign-off} & Ask a reviewer to reopen the evidence for every figure that changes the decision. Check the release, geography, unit, filters, and calculation against the original. \\[3pt]
+\textbf{After scoring} & Count correct, traceable answers. Track asserted errors, missing answers, and justified limits separately. Record review time if it matters to the buying decision. \\
+\bottomrule
+\end{tabularx}
 
-The companion reports document the questions, retrieval settings, publisher keys, and citation scoring. The 60/60 result came from the 60 evaluated questions, on a bank reused after product development. On a separate bank with a different search configuration, the combined setup scored 53/60. These are benchmark results on official-statistics questions. The study measured answer correctness and citation quality. It did not measure realized financial impact or the suitability of automating a particular decision.
+\panel{mint}{
+\textbf{Try it with a real brief.}\par
+Bring one recurring decision, the rule your team uses, and a publisher release you already trust. \href{https://whiteboxx.ai/}{Talk to Whiteboxx} about running it alongside your current workflow.
+}
+
+\subhead{Research and data}
+\textbf{Is Web Search Enough for Official Statistics?}\\
+A paired study of source hints, models, and curated data. \href{\studyone}{Read the preprint.}\par
+\textbf{Where Does Specialized Search Help?}\\
+A comparison of hosted search, direct specialist search, and maintained rows. \href{\studytwo}{Read the preprint.}\par
+\notes{Whiteboxx develops the maintained data system evaluated in these studies. The studies measured answer accuracy and citation support. Financial impact was outside the study scope. \href{\benchmark}{Download the benchmark questions, publisher locators, scores, and verification code.}}
+
 \end{document}
