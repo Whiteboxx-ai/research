@@ -1,0 +1,116 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,microtype,hyperref}
+\hypersetup{hidelinks}
+\title{Where Does Specialized Search Help?\\Web Retrieval and Curated Rows for Official Statistics}
+\author{Author metadata pending confirmation}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A specialist search API can retrieve a publication that hosted web search misses. Official-statistics questions often require a further operation: recovering a specific workbook cell, selecting a composite county total, or counting records under the right definition. In a paired 60-question experiment, GPT-6.3 Astra answered 25 questions correctly with usable citations using hosted web search. Direct Parallel Search and Extract increased that count to 39. Adding scoped Whiteboxx data while retaining the same Parallel tools increased it to 60. Specialist search's largest supported gains were in IRS migration and IBGE business statistics, while the largest remaining gaps were in French recall counts, electricity bills, and exact ACS slices. Under a separate, more tightly bounded integration on a different 60-question bank, the corresponding scores were 21, 15, and 53. The evidence for specialist search is conditional on the interface and questions. Maintained data provided the largest gain in both configurations studied.
+\end{abstract}
+
+\section{Question}
+Official-statistics tasks separate evidence discovery from observation retrieval. Finding an archive can end a search task and leave the data task incomplete. We evaluate which failures ordinary browsing, a direct specialist interface, and a scoped curated-data interface can resolve with the same answering model. We distinguish evidence limits at the publisher from access failures by the system.
+
+\section{Related work}
+BrowseComp evaluates agents on facts that are hard to locate on the web \cite{browsecomp}. WebGPT shows how browsing and reference collection can be combined \cite{webgpt}. ALCE formalizes separate criteria for correctness and citation quality \cite{alce}. Table reasoning benchmarks such as TAT-QA provide tabular evidence with task-specific numerical operations \cite{tatqa}. Our tasks require discovery, selection, extraction, numerical reasoning, and provenance in the same attempt. The endpoint penalizes finding a relevant document without recovering the required observation.
+
+\section{Benchmark and reference construction}
+The primary bank contains 60 questions, ten from each of six publishers: Census ACS, IRS SOI county migration, EIA Form 861, IBGE CEMPRE, RappelConso, and MoSPI HCES. Each publisher contributes two lookups, two edition or definition questions, two comparisons, two trends or multi-input questions, and two evidence-boundary questions. The question set is shared with the companion paper on hosted web, source hints, and model changes. The two papers examine different contrasts and do not provide independent replications of shared arms. A separate bank, with the same balance and different questions, is used in a second experiment with a different integration.
+
+Reference answers were assembled from publisher records before scored dispatch. The keys identify editions, original URLs, row or table selectors, units, factual values or justified limits, and required precision. For a multi-input calculation, source values and the published basis for their combination are checked before rounding. Examples include keeping IRS individuals separate from tax returns, and using monthly publication date and the notice-link suffix when aggregating RappelConso. The answering agents received questions without key excerpts, case-specific API selectors, or additional source-name prompts.
+
+\section{Primary experiment}
+All arms used GPT-6.3 Astra at low reasoning on the standard Responses API tier. Each got the same question text and was evaluated on its first attempt. The private grader key was inaccessible to answering tools. Arms differed in tool menu and retrieval instructions.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lp{9.5cm}@{}}
+\toprule
+Arm & Request, tools, and limits \\
+\midrule
+Hosted web & OpenAI hosted public search and page reading, with required tool use, 20 hosted actions and up to 8,000 output tokens. \\
+Direct Parallel & Direct \texttt{/v1/search} in Fast mode and \texttt{/v1/extract}, with one to three keyword queries per search, up to eight search results and 5,000 evidence characters per result. An extract accepts one or two public URLs, including links discovered on a publisher page. The first call is search. \\
+Parallel and curated data & Same Parallel endpoints and allowance. Add a source-granted lake catalog, place resolution, estimates and exact reads, including batches. The first call is catalog discovery. The model uses public search where maintained records leave gaps. \\
+\bottomrule
+\end{tabular}
+\caption{The three primary study configurations.}
+\end{table}
+
+The custom tool loops allow ten model turns, including a reserved final writing turn, and 3,600 output tokens per model call. They stop at 45,000 request tokens and a 240-second attempt deadline. They allow eight Parallel units per attempt, counting one search request or one extracted URL as a unit. The lake arm has a separate eight-operation allowance and counts each selector within a batch. The hosted provider can make several browsing actions within a single model response. The hosted and direct Parallel arms compare full retrieval configurations with distinct interfaces, orchestration and request lengths.
+
+The lake interface serves observations whose source, measure, place, release, and breakdown can be queried explicitly. Rows carry a publisher reference where available and a retained record ID. This gives a model the means to cite a row and to show the inputs to a derived result. The intervention is the combination of maintained publisher inputs, a structured query interface, source grants, and a lake-first policy. The study cannot separate the causal effect of each component. The served implementation was pinned to revision \texttt{62e82150eb}.
+
+\section{Scoring}
+The factual endpoint requires all material components of an answer to match the reference, including any figure, signed calculation, edition, geography, and justified evidence limit. Citation quality ranges from zero for unusable evidence to three for exact original or directly traceable evidence. One is relevant but insufficient. Two is an independently usable original locator. The joint endpoint requires full factual credit and citation quality of at least two. The lowest material citation quality determines the response score. All 60 attempts remain in the denominator. One direct Parallel attempt failed at the harness before returning an answer.
+
+GPT-6.2 Astra scored shuffled responses with opaque identifiers and the publisher key. Arm names were hidden and citation formats could reveal their origin. For decision-facing errors, the audit distinguished wrong asserted claims, wrong tentative claims, false claims that a publisher's evidence could not answer the question, and omitted or partial answers. Five cases with an incorrect availability claim were aligned to the availability category after reviewing the answer text. Accuracy scores were unchanged.
+
+\section{Results}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Arm & Correct & Correct and supported & Supported among 48 answerable \\
+\midrule
+Hosted web & 28/60 & 25/60 & 16/48 \\
+Direct Parallel & 40/60 & 39/60 & 28/48 \\
+Parallel and curated data & 60/60 & 60/60 & 48/48 \\
+\bottomrule
+\end{tabular}
+\caption{Primary benchmark results. Supported evidence limits account for the remaining wins.}
+\end{table}
+
+Direct Parallel gained 14 supported answers over hosted web, with 16 paired wins and two losses. The combined arm gained another 21, with 21 wins and no losses against direct Parallel. All three recognized the 12 genuine evidence limits on factual grounds, and the combined arm supported all 12. Across the 48 answerable cases, factual counts were 16, 28, and 48. Fifty-seven answers in the combined arm had the highest citation grade, and three had grade two.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Supported questions & Hosted web & Direct Parallel & Parallel and lake \\
+\midrule
+ACS & 4 & 6 & 10 \\
+IRS migration & 2 & 7 & 10 \\
+EIA & 2 & 5 & 10 \\
+IBGE & 5 & 9 & 10 \\
+RappelConso & 2 & 2 & 10 \\
+MoSPI & 10 & 10 & 10 \\
+\midrule
+Lookup & 3 & 5 & 12 \\
+Edition or definition & 5 & 8 & 12 \\
+Comparison & 5 & 6 & 12 \\
+Trend or multiple inputs & 3 & 9 & 12 \\
+Evidence limit & 9 & 11 & 12 \\
+\bottomrule
+\end{tabular}
+\caption{Supported answers by source (ten questions each) and task (twelve each).}
+\end{table}
+
+\paragraph{Where direct search helped.}
+The largest gains over hosted browsing were five IRS questions and four IBGE questions. Trend and multi-input tasks gained six supported answers. The ability to target a retrieval objective, issue short search queries, read relevant pages, and follow links helped in this setup. The benchmark did not isolate these API affordances from one another. Both web-only setups were already sufficient for the ten MoSPI questions. Two direct Parallel attempts exhausted the eight-unit allowance. Spending headroom alone does not establish that additional queries would have recovered particular values.
+
+\paragraph{Where curated rows helped.}
+France and EIA accounted for thirteen of the 21 net supported gains over direct Parallel. The combined arm received maintained rows on 59 questions and called Parallel on 15. A returned row measures access. It does not by itself establish that the answer used that row. In October 2026, direct Parallel cited an official RappelConso query and gave 292 domestic recalls. The query lacked the domestic-only filter and used a different count field. The reference count is 257 distinct notice identifiers with domestic links. The combined arm used the domain-specific selector and cited the result. For electricity, hosted search sometimes reached the notice that an older publication series had ended without finding values in the separate EIA-861 workbooks. Maintained data supplied the needed state, sector, period, and measure.
+
+\paragraph{Resource observations.}
+For completed attempts, median elapsed times were 15.4, 15.3, and 18.2 seconds. Answering-model spend across the scored sets was \$7.04, \$8.61, and \$6.34 respectively. Metered or tariff-bounded Parallel cost was \$0.155 in the direct arm and \$0.017 in the combined arm, with \$0.055 in recorded lake-query cost. These exclude ingestion, maintenance, and labor. They describe this collector's execution conditions, including any warehouse caching, rather than cold or production service latency.
+
+\section{Second question bank}
+An additional 60-question bank used the same publishers and task strata and distinct question text. It used the same answering model and low reasoning. Hosted browsing allowed 12 hosted actions. The two specialist arms used Parallel Fast and Extract through a bounded adapter, with five search or extraction units and six model turns, a 1,200-character per-result projection, and extraction restricted to URLs returned by search. The lake arm had five catalog or read operations. Results were 25/21, 18/15, and 53/53 for factual/supported counts respectively. In that configuration specialist search alone scored below hosted browsing. With the curated data enabled, the same specialist configuration gained 38 supported answers over its search-only arm. Question bank and interface both differ between experiments, so their difference cannot identify the effect of relaxing one particular limit.
+
+\section{Limitations and scope}
+The primary questions were reused after product development informed by earlier results on that bank. The second bank provides different cases under a different configuration, with the same publisher families and no random sample of tasks. Shared releases make questions dependent. These studies report paired descriptive differences. They do not establish a universal ordering of providers or evaluate every Parallel tier. Results can change with search indexes, publication revisions, or reader coverage. The automated grader can miss unsupported claims, and a top score is a benchmark result rather than an assertion of error-free production use. The release includes both question banks, publisher locators, case-level scores and sanitized request configurations. Commercial software and live retrieval services remain external dependencies.
+
+\section*{Disclosure}
+Whiteboxx develops the maintained data system evaluated here. Generative AI was used for experimental answering, automated adjudication, software implementation, analysis assistance, and preparation of this manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{browsecomp} OpenAI. BrowseComp: A Simple Yet Challenging Benchmark for Browsing Agents. 2025. \url{https://arxiv.org/abs/2504.12516}
+\bibitem{webgpt} R. Nakano et al. WebGPT: Browser-assisted question-answering with human feedback. 2021. \url{https://arxiv.org/abs/2112.09332}
+\bibitem{alce} T. Gao, H. Yen, J. Yu, and D. Chen. Enabling Large Language Models to Generate Text with Citations. 2023. \url{https://arxiv.org/abs/2305.14627}
+\bibitem{tatqa} F. Zhu et al. TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance. ACL-IJCNLP, 2021. \url{https://aclanthology.org/2021.acl-long.254/}
+\bibitem{parallel} Parallel Web Systems. Search API and Extract API documentation. \url{https://docs.parallel.ai/search/search-quickstart} and \url{https://docs.parallel.ai/extract/extract-quickstart}
+\end{thebibliography}
+\end{document}

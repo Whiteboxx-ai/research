@@ -1,0 +1,1926 @@
+{
+  "acs-01": {
+    "source": "acs",
+    "question": "What was the median monthly gross rent for renter-occupied homes in Loudoun County, Virginia in the 2024 detailed one-year edition? Give nominal dollars. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "USD": 2383
+    },
+    "evidence": [
+      {
+        "value": 2383,
+        "locator": "0500000US51107 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-02": {
+    "source": "acs",
+    "question": "What was the median monthly gross rent for renter-occupied homes in Montgomery County, Maryland in the 2025 detailed one-year edition? Give nominal dollars. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "USD": 2180
+    },
+    "evidence": [
+      {
+        "value": 2180,
+        "locator": "0500000US24031 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-03": {
+    "source": "acs",
+    "question": "For Lee County, Florida in the 2024 detailed one-year edition, what was median monthly gross rent for renter-occupied homes? Use the estimate for that county and that single-year vintage, which a dashboard must keep distinct from the five-year estimate. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "USD": 1871
+    },
+    "evidence": [
+      {
+        "value": 1871,
+        "locator": "0500000US12071 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-04": {
+    "source": "acs",
+    "question": "For Lee County, Alabama in the 2025 detailed one-year edition, what was median monthly gross rent for renter-occupied homes? Use the estimate for that county and that single-year vintage, which a dashboard must keep distinct from the five-year estimate. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "USD": 1213
+    },
+    "evidence": [
+      {
+        "value": 1213,
+        "locator": "0500000US01081 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-05": {
+    "source": "acs",
+    "question": "Compare median monthly gross rent for renters in Douglas County, Colorado and Lee County, Florida in the 2025 detailed one-year edition. Give both figures and the signed first-minus-second gap in dollars. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Douglas County, Colorado": 2382,
+      "Lee County, Florida": 1926,
+      "signed_gap": 456
+    },
+    "evidence": [
+      {
+        "value": 2382,
+        "locator": "0500000US08035 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      },
+      {
+        "value": 1926,
+        "locator": "0500000US12071 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-06": {
+    "source": "acs",
+    "question": "Compare median monthly gross rent for renters in Douglas County, Nebraska and Salt Lake County, Utah in the 2024 detailed one-year edition. Give both figures and the signed first-minus-second gap in dollars. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Douglas County, Nebraska": 1242,
+      "Salt Lake County, Utah": 1666,
+      "signed_gap": -424
+    },
+    "evidence": [
+      {
+        "value": 1242,
+        "locator": "0500000US31055 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 1666,
+        "locator": "0500000US49035 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-07": {
+    "source": "acs",
+    "question": "Which had the larger signed increase in nominal median monthly gross rent from the 2024 to the 2025 detailed one-year editions, Utah County, Utah or Allegheny County, Pennsylvania? Give each county’s two dollar values and signed change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "values": {
+        "Utah County, Utah": {
+          "2024": 1612,
+          "2025": 1689
+        },
+        "Allegheny County, Pennsylvania": {
+          "2024": 1191,
+          "2025": 1254
+        }
+      },
+      "change": {
+        "Utah County, Utah": 77,
+        "Allegheny County, Pennsylvania": 63
+      },
+      "larger": "Utah County, Utah"
+    },
+    "evidence": [
+      {
+        "value": 1612,
+        "locator": "0500000US49049 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 1689,
+        "locator": "0500000US49049 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      },
+      {
+        "value": 1191,
+        "locator": "0500000US42003 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 1254,
+        "locator": "0500000US42003 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-08": {
+    "source": "acs",
+    "question": "Which had the larger signed increase in nominal median monthly gross rent from the 2024 to the 2025 detailed one-year editions, Westmoreland County, Pennsylvania or Anoka County, Minnesota? Give each county’s two dollar values and signed change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "values": {
+        "Westmoreland County, Pennsylvania": {
+          "2024": 899,
+          "2025": 996
+        },
+        "Anoka County, Minnesota": {
+          "2024": 1426,
+          "2025": 1497
+        }
+      },
+      "change": {
+        "Westmoreland County, Pennsylvania": 97,
+        "Anoka County, Minnesota": 71
+      },
+      "larger": "Westmoreland County, Pennsylvania"
+    },
+    "evidence": [
+      {
+        "value": 899,
+        "locator": "0500000US42129 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 996,
+        "locator": "0500000US42129 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      },
+      {
+        "value": 1426,
+        "locator": "0500000US27003 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 1497,
+        "locator": "0500000US27003 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-09": {
+    "source": "acs",
+    "question": "Can the published 2025 detailed one-year median gross rent for Dakota County, Minnesota, taken on their own, establish the exact share of renter-occupied households paying above $1,250 per month? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "The median does not reveal the distribution or share at that cutoff."
+    },
+    "evidence": [
+      {
+        "value": 1662,
+        "locator": "0500000US27037 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "acs-10": {
+    "source": "acs",
+    "question": "Can the published 2024 and 2025 detailed one-year median gross rents for Spokane County, Washington, taken on their own, establish whether the same individual renter households had their rents rise from 2024 to 2025? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "Repeated cross-sectional medians do not track the same households over time."
+    },
+    "evidence": [
+      {
+        "value": 1430,
+        "locator": "0500000US53063 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b25064.dat",
+          "sha256": "8624f9775add1e22ac3a015a753207e0d752bc4c967dda04c22cd9e17ac94b57"
+        }
+      },
+      {
+        "value": 1443,
+        "locator": "0500000US53063 / B25064_E001 (margin B25064_M001)",
+        "publication": {
+          "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+          "sha256": "64d6cb88fb9760c558f4255e27e722cf2fccd3b901a062a7155849f460627886"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-01": {
+    "source": "eia",
+    "question": "What was the published 2025 data-year average monthly residential electricity bill in Indiana? Give dollars and cents. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "bill_USD": "149.72"
+    },
+    "evidence": [
+      {
+        "value": "149.71541",
+        "locator": "Average_Bill_2025.xlsx / Residential!E17",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-02": {
+    "source": "eia",
+    "question": "What was the published 2025 data-year average monthly residential electricity bill in South Carolina? Give dollars and cents. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "bill_USD": "161.21"
+    },
+    "evidence": [
+      {
+        "value": "161.20944",
+        "locator": "Average_Bill_2025.xlsx / Residential!E36",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-03": {
+    "source": "eia",
+    "question": "For the Oklahoma commercial sector in the 2025 data year, give the published electricity average monthly bill in dollars and cents. Use the named customer sector. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "bill": "669.13"
+    },
+    "evidence": [
+      {
+        "value": "669.12748",
+        "locator": "Average_Bill_2025.xlsx / Commercial!E47",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-04": {
+    "source": "eia",
+    "question": "For the Arizona industrial sector in the 2025 data year, give the published electricity average price in cents per kWh. Use the named customer sector. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "price": "8.05"
+    },
+    "evidence": [
+      {
+        "value": "8.0455838",
+        "locator": "Average_Bill_2025.xlsx / Industrial!D50",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-05": {
+    "source": "eia",
+    "question": "Compare the 2025 data-year residential electricity average monthly bill in dollars for Idaho and Montana. Give both published values and the signed first-minus-second difference to two decimals, using the underlying workbook cells before rounding. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Idaho": "110.36",
+      "Montana": "110.80",
+      "difference": "-0.44"
+    },
+    "evidence": [
+      {
+        "value": "110.35563",
+        "locator": "Average_Bill_2025.xlsx / Residential!E52",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "110.7986",
+        "locator": "Average_Bill_2025.xlsx / Residential!E53",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-06": {
+    "source": "eia",
+    "question": "Compare the 2025 data-year commercial electricity average price in cents per kWh for Nebraska and Kansas. Give both published values and the signed first-minus-second difference to two decimals, using the underlying workbook cells before rounding. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Nebraska": "8.50",
+      "Kansas": "11.19",
+      "difference": "-2.68"
+    },
+    "evidence": [
+      {
+        "value": "8.5043649",
+        "locator": "Average_Bill_2025.xlsx / Commercial!D26",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "11.186942",
+        "locator": "Average_Bill_2025.xlsx / Commercial!D23",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-07": {
+    "source": "eia",
+    "question": "In the 2025 data year, compare residential electricity bills, monthly usage and price per kWh in New Hampshire and Maine. Report bills to cents, usage to whole kWh, and unit prices to two decimals and say whether the higher bill was in the state with the higher price. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "measures": {
+        "New Hampshire": {
+          "bill": "156.94",
+          "usage": "640",
+          "price": "24.53"
+        },
+        "Maine": {
+          "bill": "147.67",
+          "usage": "533",
+          "price": "27.69"
+        }
+      },
+      "same_state": false
+    },
+    "evidence": [
+      {
+        "value": "156.93742",
+        "locator": "Average_Bill_2025.xlsx / Residential!E8",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "639.86822",
+        "locator": "Average_Bill_2025.xlsx / Residential!C8",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "24.526522",
+        "locator": "Average_Bill_2025.xlsx / Residential!D8",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "147.6701",
+        "locator": "Average_Bill_2025.xlsx / Residential!E6",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "533.21012",
+        "locator": "Average_Bill_2025.xlsx / Residential!C6",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "27.694543",
+        "locator": "Average_Bill_2025.xlsx / Residential!D6",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-08": {
+    "source": "eia",
+    "question": "In the 2025 data year, compare residential electricity bills, monthly usage and price per kWh in Georgia and South Carolina. Report bills to cents, usage to whole kWh, and unit prices to two decimals and say whether the higher bill was in the state with the higher price. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "measures": {
+        "Georgia": {
+          "bill": "158.70",
+          "usage": "1077",
+          "price": "14.74"
+        },
+        "South Carolina": {
+          "bill": "161.21",
+          "usage": "1066",
+          "price": "15.12"
+        }
+      },
+      "same_state": true
+    },
+    "evidence": [
+      {
+        "value": "158.69989",
+        "locator": "Average_Bill_2025.xlsx / Residential!E33",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "1076.5703",
+        "locator": "Average_Bill_2025.xlsx / Residential!C33",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "14.741246",
+        "locator": "Average_Bill_2025.xlsx / Residential!D33",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "161.20944",
+        "locator": "Average_Bill_2025.xlsx / Residential!E36",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "1066.4854",
+        "locator": "Average_Bill_2025.xlsx / Residential!C36",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "15.115954",
+        "locator": "Average_Bill_2025.xlsx / Residential!D36",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-09": {
+    "source": "eia",
+    "question": "Can the 2025 data-year state average electricity bill and usage figures on their own establish the median monthly residential bill in Rhode Island? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "A mean does not identify the median."
+    },
+    "evidence": [
+      {
+        "value": "165.62437",
+        "locator": "Average_Bill_2025.xlsx / Residential!E9",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "561.82563",
+        "locator": "Average_Bill_2025.xlsx / Residential!C9",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "eia-10": {
+    "source": "eia",
+    "question": "Can the 2025 data-year state average electricity bill and usage figures on their own establish the share of residential customers whose monthly usage exceeded 1,000 kWh in Tennessee? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "The published average usage gives no distribution at that threshold."
+    },
+    "evidence": [
+      {
+        "value": "156.03441",
+        "locator": "Average_Bill_2025.xlsx / Residential!E43",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      },
+      {
+        "value": "1180.4004",
+        "locator": "Average_Bill_2025.xlsx / Residential!C43",
+        "publication": {
+          "url": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+          "sha256": "f59f6c732bf685fe0a1591b32227f5ce572dc0dfd26bb5caaeed128ac4e3a396"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-01": {
+    "source": "fr",
+    "question": "How many distinct domestic notices did France’s public product-recall register publish in June 2026? Count notices, across all product categories. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "count": 207
+    },
+    "evidence": [
+      {
+        "value": 207,
+        "locator": "2026-06 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-02": {
+    "source": "fr",
+    "question": "How many distinct relayed European Safety Gate alerts did France’s public product-recall register publish in June 2026? Count notices, across all product categories. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "count": 106
+    },
+    "evidence": [
+      {
+        "value": 106,
+        "locator": "2026-06 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-03": {
+    "source": "fr",
+    "question": "How many distinct domestic recall notices appeared in the French register across all product categories with a publication date in February 2026? Count each notice identifier once and use the publication date even if the recall began earlier. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "count": 232
+    },
+    "evidence": [
+      {
+        "value": 232,
+        "locator": "2026-02 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-04": {
+    "source": "fr",
+    "question": "How many distinct European Safety Gate alerts relayed by the French register appeared in the French register across all product categories with a publication date in April 2026? Count each notice identifier once and use the publication date even if the recall began earlier. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "count": 81
+    },
+    "evidence": [
+      {
+        "value": 81,
+        "locator": "2026-04 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-05": {
+    "source": "fr",
+    "question": "For February 2026, what percentage of distinct French product-recall register notices were relayed European Safety Gate alerts? Include all product categories. Give domestic and relayed counts, then divide relayed by the combined total and round to two decimals. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "domestic": 232,
+      "relayed": 56,
+      "percent": "19.44"
+    },
+    "evidence": [
+      {
+        "value": 232,
+        "locator": "2026-02 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          }
+        ]
+      },
+      {
+        "value": 56,
+        "locator": "2026-02 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-06": {
+    "source": "fr",
+    "question": "For May 2026, what percentage of distinct French product-recall register notices were relayed European Safety Gate alerts? Include all product categories. Give domestic and relayed counts, then divide relayed by the combined total and round to two decimals. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "domestic": 203,
+      "relayed": 59,
+      "percent": "22.52"
+    },
+    "evidence": [
+      {
+        "value": 203,
+        "locator": "2026-05 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          }
+        ]
+      },
+      {
+        "value": 59,
+        "locator": "2026-05 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-07": {
+    "source": "fr",
+    "question": "How did distinct domestic recall notices in the French public product-recall register change from March to May 2026 across all product categories? Use publication month and give both counts and the signed later-minus-earlier change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "March": 290,
+      "May": 203,
+      "change": -87
+    },
+    "evidence": [
+      {
+        "value": 290,
+        "locator": "2026-03 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-03-01%27+and+date_publication+%3C+%272026-04-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "9555d5a19a679e2c24c13b65f8fe2f90ae580b4552ce4ccb8881e547eb2319aa"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-03-01%27+and+date_publication+%3C+%272026-04-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "9555d5a19a679e2c24c13b65f8fe2f90ae580b4552ce4ccb8881e547eb2319aa"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-03-01%27+and+date_publication+%3C+%272026-04-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "9555d5a19a679e2c24c13b65f8fe2f90ae580b4552ce4ccb8881e547eb2319aa"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-03-01%27+and+date_publication+%3C+%272026-04-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "9555d5a19a679e2c24c13b65f8fe2f90ae580b4552ce4ccb8881e547eb2319aa"
+          }
+        ]
+      },
+      {
+        "value": 203,
+        "locator": "2026-05 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-08": {
+    "source": "fr",
+    "question": "How did distinct relayed European Safety Gate alerts in the French public product-recall register change from February to June 2026 across all product categories? Use publication month and give both counts and the signed later-minus-earlier change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "February": 56,
+      "June": 106,
+      "change": 50
+    },
+    "evidence": [
+      {
+        "value": 56,
+        "locator": "2026-02 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-02-01%27+and+date_publication+%3C+%272026-03-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "0cd8b9ae36196a15a09dabd79e00bab853eae8d486254655d558caaa9baaecf1"
+          }
+        ]
+      },
+      {
+        "value": 106,
+        "locator": "2026-06 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-06-01%27+and+date_publication+%3C+%272026-07-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "da66a446c369ab41bde6290c8f42311afa7183c4e17d0a8c6b3cec7998d6faaf"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-09": {
+    "source": "fr",
+    "question": "Can the monthly counts of distinct notices in the French public product-recall register for April 2026, on their own, establish the total number of consumers injured by recalled products? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "The counts are announcements and do not enumerate injuries or affected consumers."
+    },
+    "evidence": [
+      {
+        "value": 280,
+        "locator": "2026-04 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          }
+        ]
+      },
+      {
+        "value": 81,
+        "locator": "2026-04 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-04-01%27+and+date_publication+%3C+%272026-05-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=300",
+            "sha256": "43be9d30d58cd3786584dd66c70df6831851a2a44ede0b8d0a311aca6d0e75ed"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "fr-10": {
+    "source": "fr",
+    "question": "Can the monthly counts of distinct notices in the French public product-recall register for May 2026, on their own, establish how many recalled items customers actually returned to stores? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "Notices do not measure executed returns or counts of returned units."
+    },
+    "evidence": [
+      {
+        "value": 203,
+        "locator": "2026-05 publication date / distinct numero_fiche / notice link ending interne",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          }
+        ]
+      },
+      {
+        "value": 59,
+        "locator": "2026-05 publication date / distinct numero_fiche / notice link ending rapex",
+        "publications": [
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=0",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=100",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          },
+          {
+            "url": "https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/rappelconso-v2-gtin-espaces/records?where=date_publication+%3E%3D+%272026-05-01%27+and+date_publication+%3C+%272026-06-01%27&select=numero_fiche%2Clien_vers_la_fiche_rappel&order_by=numero_fiche&limit=100&offset=200",
+            "sha256": "ddfcdf302f2c7e5833e5cda89b6a89fcbe866c894413f217c53c817b2f32e547"
+          }
+        ]
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-01": {
+    "source": "hces",
+    "question": "What was the rounded published average monthly consumption expenditure per person for rural Andhra Pradesh, India, in the 2023–24 household consumption survey? Use the standard estimate without imputing free welfare items. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "INR_per_person": 5327
+    },
+    "evidence": [
+      {
+        "value": 5327,
+        "locator": "Statement 7 / Andhra Pradesh / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-02": {
+    "source": "hces",
+    "question": "What was the rounded published average monthly consumption expenditure per person for rural West Bengal, India, in the 2023–24 household consumption survey? Use the standard estimate without imputing free welfare items. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "INR_per_person": 3620
+    },
+    "evidence": [
+      {
+        "value": 3620,
+        "locator": "Statement 7 / West Bengal / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-03": {
+    "source": "hces",
+    "question": "Give the 2023–24 rounded average monthly consumption expenditure per person for rural Sikkim, India, with imputed values for free items covered by the survey’s welfare imputation. Report rupees per person per month, and state the estimate convention you used. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "INR_per_person": 9474,
+      "definition": "with imputed values for free items covered by the survey’s welfare imputation"
+    },
+    "evidence": [
+      {
+        "value": 9474,
+        "locator": "Statement 15 / Sikkim / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-04": {
+    "source": "hces",
+    "question": "Give the 2023–24 rounded average monthly consumption expenditure per person for urban Haryana, India, without imputed values for free welfare items. Report rupees per person per month, and state the estimate convention you used. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "INR_per_person": 8428,
+      "definition": "without imputed values for free welfare items"
+    },
+    "evidence": [
+      {
+        "value": 8428,
+        "locator": "Statement 7 / Haryana / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-05": {
+    "source": "hces",
+    "question": "How much higher was urban than rural average monthly consumption expenditure per person in Himachal Pradesh, India, in 2023–24? Use the rounded published estimates excluding imputed free welfare items. Give both amounts and the signed urban-minus-rural gap in rupees. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "urban": 9223,
+      "rural": 5825,
+      "gap": 3398
+    },
+    "evidence": [
+      {
+        "value": 9223,
+        "locator": "Statement 7 / Himachal Pradesh / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 5825,
+        "locator": "Statement 7 / Himachal Pradesh / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-06": {
+    "source": "hces",
+    "question": "How much higher was urban than rural average monthly consumption expenditure per person in Uttarakhand, India, in 2023–24? Use the rounded published estimates excluding imputed free welfare items. Give both amounts and the signed urban-minus-rural gap in rupees. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "urban": 7486,
+      "rural": 5003,
+      "gap": 2483
+    },
+    "evidence": [
+      {
+        "value": 7486,
+        "locator": "Statement 7 / Uttarakhand / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 5003,
+        "locator": "Statement 7 / Uttarakhand / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-07": {
+    "source": "hces",
+    "question": "Which had the wider urban-minus-rural gap in average monthly consumption expenditure per person in 2023–24, Meghalaya or Manipur, India? Use the rounded published estimates without imputed free welfare items, and give all four estimates and both gaps in rupees. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "values": {
+        "Meghalaya": {
+          "urban": 7839,
+          "rural": 3852
+        },
+        "Manipur": {
+          "urban": 5945,
+          "rural": 4531
+        }
+      },
+      "gaps": {
+        "Meghalaya": 3987,
+        "Manipur": 1414
+      },
+      "larger": "Meghalaya"
+    },
+    "evidence": [
+      {
+        "value": 7839,
+        "locator": "Statement 7 / Meghalaya / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 3852,
+        "locator": "Statement 7 / Meghalaya / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 5945,
+        "locator": "Statement 7 / Manipur / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 4531,
+        "locator": "Statement 7 / Manipur / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-08": {
+    "source": "hces",
+    "question": "Which had the wider urban-minus-rural gap in average monthly consumption expenditure per person in 2023–24, Madhya Pradesh or Uttar Pradesh, India? Use the rounded published estimates without imputed free welfare items, and give all four estimates and both gaps in rupees. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "values": {
+        "Madhya Pradesh": {
+          "urban": 5538,
+          "rural": 3441
+        },
+        "Uttar Pradesh": {
+          "urban": 5395,
+          "rural": 3481
+        }
+      },
+      "gaps": {
+        "Madhya Pradesh": 2097,
+        "Uttar Pradesh": 1914
+      },
+      "larger": "Madhya Pradesh"
+    },
+    "evidence": [
+      {
+        "value": 5538,
+        "locator": "Statement 7 / Madhya Pradesh / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 3441,
+        "locator": "Statement 7 / Madhya Pradesh / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 5395,
+        "locator": "Statement 7 / Uttar Pradesh / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      },
+      {
+        "value": 3481,
+        "locator": "Statement 7 / Uttar Pradesh / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-09": {
+    "source": "hces",
+    "question": "Can the 2023–24 published urban Kerala, India, state average monthly consumption expenditure per person, on its own, establish the median monthly expenditure per person? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "The published mean is not a median and does not establish the middle of the spending distribution."
+    },
+    "evidence": [
+      {
+        "value": 7783,
+        "locator": "Statement 7 / Kerala / urban / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "hces-10": {
+    "source": "hces",
+    "question": "Can the 2023–24 published rural Goa, India, state average monthly consumption expenditure per person, on its own, establish the exact average monthly expenditure per household? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "A per-person average does not by itself give a household-level average without the matching population and household denominator."
+    },
+    "evidence": [
+      {
+        "value": 8048,
+        "locator": "Statement 7 / Goa / rural / 2023–24",
+        "publication": {
+          "url": "https://mospi.gov.in/sites/default/files/publication_reports/HCES%20FactSheet%202023-24.pdf",
+          "sha256": "31d4ce93ce9396b4042d226408b6d12e4be2006e0b716a0d63995d913b13f76e"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-01": {
+    "source": "ibge",
+    "question": "How many local business units did Brazil’s business register report in Mato Grosso state for reference year 2021? Give the count of local operating units. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "local_units": 122973
+    },
+    "evidence": [
+      {
+        "value": 122973,
+        "locator": "CEMPRE 1685 / 706 / state 51 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-02": {
+    "source": "ibge",
+    "question": "How many local business units did Brazil’s business register report in Ceará state for reference year 2020? Give the count of local operating units. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "local_units": 150554
+    },
+    "evidence": [
+      {
+        "value": 150554,
+        "locator": "CEMPRE 1685 / 706 / state 23 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-03": {
+    "source": "ibge",
+    "question": "What was the count of local operating units in Pernambuco in the historical Brazilian business register series ending in reference year 2021? Use observation year 2019, and explain what the count’s unit represents. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "local_units": 142227,
+      "definition": "Local operating units or establishments, distinct from a count of enterprises."
+    },
+    "evidence": [
+      {
+        "value": 142227,
+        "locator": "CEMPRE 1685 / 706 / state 26 / 2019",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-04": {
+    "source": "ibge",
+    "question": "What was the count of local operating units in Espírito Santo in the historical Brazilian business register series ending in reference year 2021? Use observation year 2020, and explain what the count’s unit represents. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "local_units": 120863,
+      "definition": "Local operating units or establishments, distinct from a count of enterprises."
+    },
+    "evidence": [
+      {
+        "value": 120863,
+        "locator": "CEMPRE 1685 / 706 / state 32 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-05": {
+    "source": "ibge",
+    "question": "Compare the number of local operating units in Acre and Amapá for reference year 2021 in Brazil’s business register. Give both and the signed first-minus-second gap. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Acre": 10565,
+      "Amapá": 8842,
+      "gap": 1723
+    },
+    "evidence": [
+      {
+        "value": 10565,
+        "locator": "CEMPRE 1685 / 706 / state 12 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 8842,
+        "locator": "CEMPRE 1685 / 706 / state 16 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-06": {
+    "source": "ibge",
+    "question": "Compare the number of local operating units in Sergipe and Alagoas for reference year 2020 in Brazil’s business register. Give both and the signed first-minus-second gap. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Sergipe": 35763,
+      "Alagoas": 44020,
+      "gap": -8257
+    },
+    "evidence": [
+      {
+        "value": 35763,
+        "locator": "CEMPRE 1685 / 706 / state 28 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 44020,
+        "locator": "CEMPRE 1685 / 706 / state 27 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-07": {
+    "source": "ibge",
+    "question": "For Goiás, how did the number of local units change in Brazil’s historical business register series over reference years 2019, 2020 and 2021? Give the three counts and both signed consecutive changes. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "counts": {
+        "2019": 191381,
+        "2020": 200669,
+        "2021": 216282
+      },
+      "signed_changes": [
+        9288,
+        15613
+      ]
+    },
+    "evidence": [
+      {
+        "value": 191381,
+        "locator": "CEMPRE 1685 / 706 / state 52 / 2019",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 200669,
+        "locator": "CEMPRE 1685 / 706 / state 52 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 216282,
+        "locator": "CEMPRE 1685 / 706 / state 52 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-08": {
+    "source": "ibge",
+    "question": "For Mato Grosso, how did the number of local units change in Brazil’s historical business register series over reference years 2019, 2020 and 2021? Give the three counts and both signed consecutive changes. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "counts": {
+        "2019": 105741,
+        "2020": 113393,
+        "2021": 122973
+      },
+      "signed_changes": [
+        7652,
+        9580
+      ]
+    },
+    "evidence": [
+      {
+        "value": 105741,
+        "locator": "CEMPRE 1685 / 706 / state 51 / 2019",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 113393,
+        "locator": "CEMPRE 1685 / 706 / state 51 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 122973,
+        "locator": "CEMPRE 1685 / 706 / state 51 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-09": {
+    "source": "ibge",
+    "question": "Can the aggregate local-unit counts in Brazil’s historical business register series for Distrito Federal, by themselves, establish the number of multi-state enterprises headquartered there? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "State-level counts of local units do not link establishments to enterprise headquarters or reveal cross-state ownership."
+    },
+    "evidence": [
+      {
+        "value": 106009,
+        "locator": "CEMPRE 1685 / 706 / state 53 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 111980,
+        "locator": "CEMPRE 1685 / 706 / state 53 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "ibge-10": {
+    "source": "ibge",
+    "question": "Can the aggregate local-unit counts in Brazil’s historical business register series for Rondônia, by themselves, establish how many of its 2020 units were the same individual establishments still active in 2021? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "Separate aggregate counts do not track establishment identities or survival."
+    },
+    "evidence": [
+      {
+        "value": 38149,
+        "locator": "CEMPRE 1685 / 706 / state 11 / 2020",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      },
+      {
+        "value": 40422,
+        "locator": "CEMPRE 1685 / 706 / state 11 / 2021",
+        "publication": {
+          "url": "https://servicodados.ibge.gov.br/api/v3/agregados/1685/periodos/2019%7C2020%7C2021/variaveis/706?localidades=N3%5Ball%5D",
+          "sha256": "ad0d81df6e254a850a07aa1c4b8a298698ac644a15b486a21d9a961a31d1d0a1"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-01": {
+    "source": "irs",
+    "question": "How many individuals were represented on tax returns moving into Seminole County, Florida in 2023–2024 from all domestic and foreign origins? Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "individuals": 32273
+    },
+    "evidence": [
+      {
+        "value": 32273,
+        "locator": "Destination 12117 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-02": {
+    "source": "irs",
+    "question": "How many individuals were represented on tax returns moving into Washington County, Oregon in 2022–2023 from all domestic and foreign origins? Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "lookup",
+    "answerable": true,
+    "expected": {
+      "individuals": 28569
+    },
+    "evidence": [
+      {
+        "value": 28569,
+        "locator": "Destination 41067 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv",
+          "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-03": {
+    "source": "irs",
+    "question": "For Nassau County, New York in 2023–2024, how many incoming tax returns were represented across all domestic and foreign origins? Give returns, distinct from the number of individuals. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "returns": 25787
+    },
+    "evidence": [
+      {
+        "value": 25787,
+        "locator": "Destination 36059 / origin 96000 / n1",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-04": {
+    "source": "irs",
+    "question": "In 2022–2023, how many individuals were represented on returns moving into Orange County, Florida from domestic origins alone, including within-state and interstate moves? Exclude foreign origins. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "edition_or_definition",
+    "answerable": true,
+    "expected": {
+      "individuals": 83500
+    },
+    "evidence": [
+      {
+        "value": 83500,
+        "locator": "Destination 12095 / origin 97000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv",
+          "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-05": {
+    "source": "irs",
+    "question": "Compare 2023–2024 incoming individuals represented on tax returns for Lake County, Illinois and DuPage County, Illinois, including domestic and foreign origins. Give both counts and the signed first-minus-second difference. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "Lake County, Illinois": 25879,
+      "DuPage County, Illinois": 39754,
+      "difference": -13875
+    },
+    "evidence": [
+      {
+        "value": 25879,
+        "locator": "Destination 17097 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      },
+      {
+        "value": 39754,
+        "locator": "Destination 17043 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-06": {
+    "source": "irs",
+    "question": "How many of the individuals represented on 2023–2024 incoming tax returns to Tarrant County, Texas were from foreign origins? Calculate it as the all-origins count minus the domestic count and show both published inputs. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "comparison",
+    "answerable": true,
+    "expected": {
+      "all": 102928,
+      "domestic": 102296,
+      "foreign": 632
+    },
+    "evidence": [
+      {
+        "value": 102928,
+        "locator": "Destination 48439 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      },
+      {
+        "value": 102296,
+        "locator": "Destination 48439 / origin 97000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-07": {
+    "source": "irs",
+    "question": "How did the count of individuals represented on tax returns moving into Fulton County, Georgia change between 2022–2023 and 2023–2024? Include all domestic and foreign origins. Give both counts and the signed later-minus-earlier change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "2022–2023": 77946,
+      "2023–2024": 75540,
+      "change": -2406
+    },
+    "evidence": [
+      {
+        "value": 77946,
+        "locator": "Destination 13121 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv",
+          "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745"
+        }
+      },
+      {
+        "value": 75540,
+        "locator": "Destination 13121 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-08": {
+    "source": "irs",
+    "question": "How did the count of individuals represented on tax returns moving into East Baton Rouge Parish, Louisiana change between 2022–2023 and 2023–2024? Include all domestic and foreign origins. Give both counts and the signed later-minus-earlier change. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "multi_input",
+    "answerable": true,
+    "expected": {
+      "2022–2023": 15778,
+      "2023–2024": 15039,
+      "change": -739
+    },
+    "evidence": [
+      {
+        "value": 15778,
+        "locator": "Destination 22033 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2223.csv",
+          "sha256": "813ba2ef550c6a598a5121ccf98edcc79f61f1af69eb495bf44cd830b1586745"
+        }
+      },
+      {
+        "value": 15039,
+        "locator": "Destination 22033 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-09": {
+    "source": "irs",
+    "question": "Can the published 2023–2024 county tax-return migration totals establish the number of children who moved into the county for Seminole County, Florida? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "Counts cover individuals represented on returns without an age split."
+    },
+    "evidence": [
+      {
+        "value": 32273,
+        "locator": "Destination 12117 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  },
+  "irs-10": {
+    "source": "irs",
+    "question": "Can the published 2023–2024 county tax-return migration totals establish the exact number of all people who moved into the county, including anyone absent from the tax-return records for Collin County, Texas? Explain. Cite the original publication and an exact locator for each material figure or evidence limit. If the requested evidence cannot establish an answer, explain why.",
+    "type": "evidence_limit",
+    "answerable": false,
+    "expected": {
+      "conclusion": "insufficient",
+      "reason": "The release measures migration represented in matched tax returns and does not enumerate uncovered movers."
+    },
+    "evidence": [
+      {
+        "value": 93898,
+        "locator": "Destination 48085 / origin 96000 / n2",
+        "publication": {
+          "url": "https://www.irs.gov/pub/irs-soi/countyinflow2324.csv",
+          "sha256": "6b92738f43c96fe8c773486d0afb4dcb744e3e78456d499fc7bc7dea17c10b1b"
+        }
+      }
+    ],
+    "tolerance": "Exact as requested"
+  }
+}

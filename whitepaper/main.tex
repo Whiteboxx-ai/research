@@ -1,0 +1,74 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{xcolor,booktabs,microtype,hyperref}
+\definecolor{ink}{HTML}{102A2A}
+\definecolor{green}{HTML}{12665C}
+\definecolor{graygreen}{HTML}{E9F3EF}
+\hypersetup{colorlinks,linkcolor=green,urlcolor=green}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+\pagestyle{plain}
+\newcommand{\casebox}[1]{\noindent\colorbox{graygreen}{\parbox{\dimexpr\linewidth-2\fboxsep}{\vspace{0.25em}#1\vspace{0.25em}}}}
+\newcommand{\barrow}[3]{#1 & {\color{#3}\rule{#2mm}{7pt}} & #2/60 \\[4pt]}
+\begin{document}
+\color{ink}
+{\small\bfseries\color{green} WHITEBOXX \hfill DECEMBER 2026}
+
+\vspace{0.9em}
+{\Huge\bfseries Before an AI answer\\[2pt] becomes a business decision\par}
+\vspace{0.5em}
+{\large How to verify the numbers an AI agent uses to recommend a decision\par}
+
+\section*{A correct link can still lead to a wrong decision}
+An AI agent reported \textbf{292 domestic product recalls in France in October 2026}. It linked to an official government API. The source was real, but the request omitted the filter that distinguishes domestic recalls from European alerts relayed by France. The published register contained \textbf{257 distinct domestic notices} under the benchmark's definition.
+
+\casebox{Suppose a compliance team reviews any month above \textbf{275 domestic recalls}. At 292, the month triggers review. At 257, it does not. The figures came from the benchmark. The trigger and resulting business action are hypothetical.}
+
+The mistake was in the observation the agent selected. A reviewer would need to check the definition, the date field, which records counted, and the identifier used to deduplicate them. A government link by itself answers none of those questions.
+
+\section*{What changed when we gave the agent better access}
+We asked the same 60 official-data questions across six publishers. Answers had to be complete and correct, with citations that a reviewer could use to recover the evidence. Correctly explaining a genuine limit also earned credit.
+
+\begin{center}
+\begin{tabular}{@{}llr@{}}
+\textbf{Same model and same questions} & & \textbf{Passed} \\[4pt]
+\barrow{Astra with hosted web search}{25}{ink}
+\barrow{Astra with direct Parallel search}{39}{ink}
+\barrow{Astra with Parallel and Whiteboxx data}{60}{green}
+\end{tabular}
+\end{center}
+
+In the separate Sol comparison on the same bank, naming the source moved the score from 29 to 32 with usable citations. The evaluated Whiteboxx configuration reached 46. Changing the web-only model from Sol to Astra yielded 25 on that run, with the same requests issued at a later date.
+
+\clearpage
+\small
+{\small\bfseries\color{green} WHITEBOXX}
+
+\section*{What each tool can do for a team}
+\textbf{Use web search to find the publication and context.}
+A public page may already answer a straightforward question. Both Astra search setups passed all ten questions in the India household-spending family. Search is also useful for understanding what a source measures and looking beyond the maintained catalog.
+
+\textbf{Use specialist search to reach more of the source material.}
+Direct Parallel added supported answers on IRS migration and the Brazilian business register. It still missed some workbook values and recall counts. Finding an archive or a relevant register page can leave the requested row unresolved.
+
+\textbf{Use Whiteboxx when a decision depends on an exact observation.}
+Whiteboxx agents can query maintained data by measure, edition, place, and breakdown, and carry the publisher reference or record identifier into the answer. That makes the figures behind a comparison visible to the person who signs it off. In the benchmark, the combined setup recovered figures that the search-only setups left unresolved, including EIA workbook values and distinct French recall counts. It also correctly explained all 12 genuine evidence limits.
+
+\section*{How to trial it on a decision you already make}
+Choose one recurring decision where an error changes a threshold, rank, eligibility outcome, or budget. Give your existing research workflow and Whiteboxx the same briefs. Before seeing the responses, have the person responsible for the decision record the official evidence, required precision, and acceptable reasons to leave a result unresolved.
+
+\begin{enumerate}
+\item Compare whether the same decision would follow from each answer. Check the geography, period, unit, and calculation.
+\item Ask a second reviewer to reopen every material citation and find the observation it is cited for.
+\item Record wrong claims separately from missing answers. Measure the review time and any rework needed before sign-off.
+\end{enumerate}
+
+\casebox{Bring a recurring brief, its decision rule, and one release your team already trusts to an evaluation with \href{https://whiteboxx.ai/}{Whiteboxx}. Compare the evidence you can reopen alongside the answers you receive.}
+
+\section*{Research behind these findings}
+\textit{Is Web Search Enough for Official Statistics? A Paired Study of Source Hints, Models, and Curated Data.}
+
+\textit{Where Does Specialized Search Help? Web Retrieval and Curated Rows for Official Statistics.}
+
+The companion reports document the questions, retrieval settings, publisher keys, and citation scoring. The 60/60 result came from the 60 evaluated questions, on a bank reused after product development. On a separate bank with a different search configuration, the combined setup scored 53/60. These are benchmark results on official-statistics questions. The study measured answer correctness and citation quality. It did not measure realized financial impact or the suitability of automating a particular decision.
+\end{document}

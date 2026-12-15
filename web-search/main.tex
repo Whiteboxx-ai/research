@@ -1,0 +1,93 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,microtype,hyperref}
+\hypersetup{hidelinks}
+\title{Is Web Search Enough for Official Statistics?\\A Paired Study of Source Hints, Models, and Curated Data}
+\author{Author metadata pending confirmation}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Research agents asked for official statistics must recover the right observation, distinguish it from nearby alternatives, and show where it came from. We evaluate these requirements on 60 questions drawn from six publishers, including 48 questions with determinate answers and 12 that probe the limits of published evidence. With GPT-6.2 Sol, hosted web search answered 32 questions correctly, and 29 also had usable citations. Naming the source changed the jointly correct-and-supported count to 32 while leaving the factual count at 32. A lake-first Whiteboxx configuration with the same model and source hint reached 47 factual and 46 supported answers. This configuration was evaluated on the same bank after product development informed by previous runs. A later replay of the hosted-web requests with GPT-6.3 Astra reached 28 factual and 25 supported answers. The model replay used identical request settings, with live search at different times. Naming a source can make evidence easier to locate for review, but precise publisher records remain a separate retrieval problem.
+\end{abstract}
+
+\section{Introduction}
+A search result can identify a government agency, a dataset, and even a table without exposing the cell needed for a decision. A different release of that table may have the same title. A county total may sit in the same file as a subtotal, and a table about individuals may also contain returns. These mistakes matter in a workflow that uses a threshold or a ranking. A citation helps when it identifies the evidence for the exact measure, geography, period, and arithmetic.
+
+We ask three questions. How much does naming the intended source help a web-enabled agent? Does changing the answering model improve the same hosted-web requests? How much does a source-granted, curated-data configuration improve results when it receives the same source hint as the web arm? The first comparison tests a prompt change. The model replay is matched on wire requests. The third compares evaluated retrieval configurations, including catalog-first behavior and the data interface.
+
+\section{Related work}
+WebGPT treats browsing and reference collection as part of long-form question answering \cite{webgpt}. ALCE measures answer correctness and citation quality separately \cite{alce}. Our score follows that distinction and makes support depend on a locator for the exact statistical observation or stated evidence boundary. WikiTableQuestions tests compositional questions over supplied tables \cite{wiki}, and TAT-QA covers numerical reasoning over tables and prose in financial reports \cite{tatqa}. In our tasks, the agent must find the publication and the appropriate slice before computing the answer.
+
+\section{Benchmark construction}
+The unit of analysis is one question. We chose six source families and assigned each 10 questions, with two questions of each type: single lookup, edition or definition, comparison, trend or multiple inputs, and evidence limit. The mix gives the analysis equal weight by publisher and task type. It does not estimate the distribution of production research requests.
+
+\begin{table}[h]
+\centering\small
+\begin{tabular}{@{}lp{9cm}@{}}
+\toprule
+Source family & Evidence and distinctions \\
+\midrule
+U.S. Census ACS & Detailed one-year gross rent. County codes, release vintage, and five-year alternatives. \\
+IRS SOI migration & County inflows. Returns versus individuals and all-origins versus domestic totals. \\
+EIA Form 861 & State electricity bills, usage, and unit prices by customer sector and data year. \\
+IBGE CEMPRE & Historical business-register local units, state filters, and signed changes. \\
+RappelConso & Distinct domestic and relayed notices by publication month. \\
+MoSPI HCES & Per-person expenditure by sector, state, and treatment of welfare imputation. \\
+\bottomrule
+\end{tabular}
+\caption{Sources, with ten questions from each family.}
+\end{table}
+
+Publisher references were prepared before scored requests and isolated from the answering agents. Each key records the expected value or evidence boundary, citation locator, and applicable precision. Examples include an ACS table, year, variable, and GEOID, an IRS row and count column, and a workbook sheet and coordinate. The accompanying questions file preserves the requested precision, publication URLs and locators. No arm received publisher extracts or answer keys. The grading process distinguished published values that an agent could not retrieve from evidence limits inherent to the question. For example, an aggregate mean alone cannot identify the share above a threshold.
+
+\section{Experimental design}
+All attempts began with an empty conversation. In the Sol comparison each arm used GPT-6.2 Sol at low reasoning through the OpenAI Responses API. The plain-web arm received the question and hosted public web search with page reading. The hosted request required a tool call and allowed up to 20 hosted actions and 8,000 output tokens. The source-hint arm added the source name to the same question, without a supplied link, table code, or value. For example, the Maricopa County rent question adds the sentence “Use U.S. Census Bureau American Community Survey (ACS).” A question can still identify its target source implicitly through its wording. The hint estimates the effect of making the source explicit.
+
+The lake-first Sol arm used the same source-hinted question and added a scoped Whiteboxx data interface. The options were catalog discovery, place resolution, estimate, an exact read, and batches of two to four selectors, with each selector counted against the data allowance. The model had to check maintained data first and could use hosted search for unestablished observations. Publisher references and exact row identifiers were exposed in tool results. The evaluated configuration used product revision \texttt{62e82150eb}, with verified source grants, five lake operations and up to six model turns per task, including a reserved final writing turn. This evaluation took place after the product team had observed earlier failure patterns on this bank. Its results describe performance on the benchmark after that development. The comparison includes tool access and catalog-first instructions.
+
+The Astra hosted-web condition reissued all 60 saved plain-web requests with only the model field changed to GPT-6.3 Astra. We verified request equality after substituting the Sol model field. Web results were live and retrieval took place later. Thus the replay estimates the observed model-and-time difference with the same request contract. It does not identify a model effect under identical retrieved documents.
+
+\section{Scoring and analysis}
+Factual credit requires every material value, calculation, edition, scope, and inference to match the publisher key. Citation quality is scored independently at the lowest quality across required material inputs. The four grades are zero for absent, unusable, or materially contradicted evidence, one for relevant but insufficient evidence, two for an independently usable original locator, and three for exact original evidence or a directly traceable row. A supported answer requires factual credit and citation grade at least two. A correctly supported limit can pass. All 60 attempted questions remain in the denominator.
+
+GPT-6.2 Astra graded shuffled responses against the independent publisher keys under opaque IDs and without arm labels. Tool evidence can reveal the kind of interface, so anonymization was partial. A subsequent mixed audit included the old responses and the model replay, using the same factual and citation rubric plus a label for decision-facing errors. We retain the original adjudicated totals for the three Sol configurations. The mixed audit agreed on all three Sol factual totals and changed one supported classification in plain web and one in the lake-first arm. The Astra rows use the mixed audit. There was one answer per question and setup. Results are paired by question. Questions within a publisher share data and definitions, so the reported win and loss counts are descriptive.
+
+\section{Results}
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Setup & Factually correct & Correct with usable citations \\
+\midrule
+Sol with hosted web & 32/60 & 29/60 \\
+Sol with hosted web and source hint & 32/60 & 32/60 \\
+Sol with Whiteboxx and hosted web fallback & 47/60 & 46/60 \\
+Astra with hosted web & 28/60 & 25/60 \\
+\bottomrule
+\end{tabular}
+\caption{First-attempt results on the same questions.}
+\end{table}
+
+\paragraph{Source hint.} There were three factual wins and three factual losses relative to plain web. With the citation requirement there were five wins and two losses, a net gain of three questions. Examples in the IRS family show how a model can identify an exact filename, county code, row, and field while omitting the published value.
+
+\paragraph{Model replay.} Astra had one factual win and five factual losses relative to the frozen Sol web answers. With citation support it had two wins and six losses. Both web models recognized the 12 genuine evidence limits on the factual criterion. Among the 48 questions with answers, the factual counts were 20 for Sol and 16 for Astra. The replay supplies no observed gain from changing the model in this hosted-web configuration. It was not a contemporaneous test of a representative sample of models or queries.
+
+\paragraph{Curated-data configuration.} Relative to source-hinted web, the lake-first Sol arm had 22 supported wins and eight losses. Its supported score increased from 32 to 46. RappelConso increased from two to ten supported answers, and IRS migration from three to seven. MoSPI was the reverse: both Sol web configurations supported all ten, while the evaluated lake-first arm supported six. This variation matters for routing. Several missing or imputation-specific observations required resolving the correct publisher statement, and a well-indexed public release can already be sufficient.
+
+\section{Decision-facing errors}
+In the mixed audit, the two wrong figures asserted with caveats in the plain Sol web cell were an IRS inflow count and a Census rent estimate. For Orange County, California, the answer led with \$2,551 before acknowledging an intermediary and the lack of direct confirmation. The 2024 detailed one-year ACS cell gives \$2,483. With a hypothetical \$2,500 screening threshold, those values fall on opposite sides. The decision is illustrative and no downstream loss was measured. Most Sol web factual misses were omitted results, partial answers, or erroneous claims about the availability of evidence. The distinction matters because a wrong number can move a decision, while an omitted result leaves a hole a reviewer can see.
+
+\section{Limits and reproducibility}
+The questions were selected for statistical reasoning and evidence traceability, with balanced strata and no population sampling frame. The study evaluates one attempt per setup, so we cannot infer run-to-run reliability. Search rankings, page availability, and indexed content may change. The two hosted-model cohorts ran at different times. The maintained-data configuration had a privileged source grant and had been developed with knowledge of prior failure patterns on the same bank. Its score is a same-bank evaluation, with neither out-of-sample generalization nor an isolated estimate of data cleaning. The automated judge shares a model family with the answering systems and its scores are not a measure of user trust. Accompanying materials provide the questions, publisher locators, sanitized request settings, and per-case grades. The companion paper studies two public retrieval interfaces and the addition of curated data with the answering model held fixed.
+
+\section*{Disclosure}
+Whiteboxx develops the curated data system evaluated in this study. Generative AI was used for experimental answering, automated adjudication, software implementation, analysis assistance, and preparation of this manuscript. The answering and judging roles and settings are described above.
+
+\begin{thebibliography}{9}
+\bibitem{webgpt} R. Nakano et al. WebGPT: Browser-assisted question-answering with human feedback. 2021. \url{https://arxiv.org/abs/2112.09332}
+\bibitem{alce} T. Gao, H. Yen, J. Yu, and D. Chen. Enabling Large Language Models to Generate Text with Citations. 2023. \url{https://arxiv.org/abs/2305.14627}
+\bibitem{wiki} P. Pasupat and P. Liang. Compositional Semantic Parsing on Semi-Structured Tables. ACL-IJCNLP, 2015. \url{https://aclanthology.org/P15-1142/}
+\bibitem{tatqa} F. Zhu et al. TAT-QA: A Question Answering Benchmark on a Hybrid of Tabular and Textual Content in Finance. ACL-IJCNLP, 2021. \url{https://aclanthology.org/2021.acl-long.254/}
+\end{thebibliography}
+\end{document}
