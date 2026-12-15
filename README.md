@@ -2,13 +2,13 @@
 
 | Document | Manuscript | Source |
 | --- | --- | --- |
-| Is Web Search Enough for Official Statistics? | [PDF](web-search/main.pdf) | [LaTeX](web-search/main.tex) |
-| Where Does Specialized Search Help? | [PDF](specialized-search/main.pdf) | [LaTeX](specialized-search/main.tex) |
+| [Is Web Search Enough for Official Statistics?](https://doi.org/10.5281/zenodo.25233612) | [PDF](web-search/main.pdf) | [LaTeX](web-search/main.tex) |
+| [Where Does Specialized Search Help?](https://doi.org/10.5281/zenodo.25233663) | [PDF](specialized-search/main.pdf) | [LaTeX](specialized-search/main.tex) |
 | Before an AI Answer Becomes a Business Decision | [PDF](whitepaper/main.pdf) | [LaTeX](whitepaper/main.tex) |
 
 The first two folders contain original empirical papers. The [benchmark materials](benchmark/README.md) contain the two question banks, their publisher keys, case-level grades, request settings, and a check that reproduces the headline counts. The third folder contains the whitepaper for corporate readers.
 
-The manuscripts are author-review copies. The research manuscripts list Gautam Mehra. The supporting dataset is available under CC BY 4.0 at [10.5281/zenodo.25233080](https://doi.org/10.5281/zenodo.25233080). The papers share a benchmark in part and have different research questions. The buyer whitepaper cites the technical manuscripts by title until public identifiers are available.
+Gautam Mehra authored both research papers. Zenodo hosts them as open preprints under CC BY 4.0. The supporting dataset is available under CC BY 4.0 at [10.5281/zenodo.25233080](https://doi.org/10.5281/zenodo.25233080). The papers share a benchmark in part and have different research questions. The buyer whitepaper links to both preprints.
 
 ## Verify and build
 
