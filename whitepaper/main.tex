@@ -1,7 +1,7 @@
 \documentclass[11pt]{article}
 \usepackage[letterpaper,top=0.74in,bottom=0.70in,left=0.80in,right=0.80in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,xcolor,tabularx,booktabs,array,fancyhdr,tikz,hyperref}
+\usepackage{lmodern,microtype,xcolor,tabularx,booktabs,array,fancyhdr,graphicx,tikz,hyperref}
 % whiteboxx.ai /website.css, including its success and error colors.
 \definecolor{ink}{HTML}{19191A}
 \definecolor{accent}{HTML}{8600BB}
@@ -20,7 +20,7 @@
 \renewcommand{\familydefault}{\sfdefault}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\small\bfseries\color{ink} WHITEBOXX}
+\fancyhead[L]{\raisebox{-1pt}{\includegraphics[height=13pt]{whiteboxx-logo.png}}}
 \fancyhead[R]{\small\color{muted} RESEARCH FOR ENTERPRISE BUYERS}
 \fancyfoot[L]{\footnotesize\color{muted} BEFORE AN AI ANSWER BECOMES A BUSINESS DECISION}
 \fancyfoot[R]{\footnotesize\color{ink}\bfseries \thepage}
